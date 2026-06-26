@@ -1,0 +1,17 @@
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # MERGE GATE — dormant until the graybox CLI is published (Phase B).
+      # Then replace the echo below with: npx --yes graybox validate ./org
+      # Until then, contributors run `graybox validate ./org` locally (see README).
+      - run: echo "validate gate is dormant until the graybox CLI is published (Phase B); run 'graybox validate ./org' locally for now"
