@@ -21,8 +21,8 @@ graybox report ./org --out report.md   # the diagnosis deliverable
 
 ## CI merge gate
 
-`.github/workflows/validate.yml` runs `graybox validate ./org` on every PR and
-push to `main`. It activates once the graybox CLI is published (Phase B).
+`.github/workflows/validate.yml` runs `npx --yes @graybox/cli validate ./org` on
+every PR and push to `main`. It activates once `@graybox/cli` is published (Phase B).
 
 ## Provenance
 
