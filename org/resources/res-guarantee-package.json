@@ -1,0 +1,12 @@
+{
+  "id": "res-guarantee-package",
+  "name": "Standard guarantee package",
+  "description": "The standard seller offer: guaranteed floor, six-month sale guarantee, upfront token, rent coverage, zero commission; plus the buyer one-year quality assurance.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

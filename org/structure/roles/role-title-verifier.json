@@ -1,0 +1,17 @@
+{
+  "id": "role-title-verifier",
+  "name": "Title / legal verifier",
+  "metadata": {
+    "status": "unfilled - functional role; external lawyer panel likely involved"
+  },
+  "provenance": {
+    "source": "process-map.md Process 3 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Trace chain of title; check encumbrances and litigation",
+    "Produce title opinion; verify society standing and seller-loan status"
+  ]
+}

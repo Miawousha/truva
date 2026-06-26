@@ -1,0 +1,20 @@
+{
+  "id": "act-treasury",
+  "name": "Manage working capital and treasury",
+  "description": "Fund and track cash tied up in every live home (tokens, renovation, rent, marketing), manage the venture-debt facility, and monitor the cash conversion cycle as volume grows. Process 10.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 10",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-finance",
+  "input_resource_ids": [
+    "res-working-capital",
+    "res-cost-ledger"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-working-capital"
+  ]
+}

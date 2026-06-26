@@ -1,0 +1,18 @@
+{
+  "id": "proc-buyer-matching",
+  "name": "Buyer Acquisition and Matching",
+  "description": "Turns buyer demand into qualified, matched prospects. Process 6.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 6",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-capture-buyer-leads",
+    "act-qualify-buyer",
+    "act-match-followup"
+  ],
+  "trigger": "Buyer enquiry",
+  "beneficiary_stakeholder_id": "sh-buyer"
+}

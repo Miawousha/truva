@@ -1,0 +1,21 @@
+{
+  "id": "act-service-assurance",
+  "name": "Service the one-year buyer quality assurance",
+  "description": "During the one-year assurance period, receive and resolve buyer-reported quality and maintenance issues. Claims are a cost after the margin is booked and trace back to renovation quality. Step 9.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 9.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-assurance-log"
+  ],
+  "output_resource_ids": [
+    "res-assurance-log"
+  ],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

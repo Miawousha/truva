@@ -1,0 +1,27 @@
+{
+  "id": "proc-close",
+  "name": "Transaction Close and Registration",
+  "description": "Completes financing, paperwork, and the legal transfer. 15-60 days after the MoU. Process 8.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 8",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "activity_ids": [
+    "act-buyer-loan-coord",
+    "act-close-seller-loan",
+    "act-obtain-noc",
+    "act-prepare-deed",
+    "act-registration-readiness",
+    "act-execute-registration",
+    "act-reconcile-deal",
+    "act-seller-payout",
+    "act-transaction-close"
+  ],
+  "trigger": "Signed MoU",
+  "cycle_time": {
+    "value": 60,
+    "unit": "days"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ka-title-verification",
+  "name": "Title-verification practice",
+  "description": "The legal know-how for tracing chain of title and clearing encumbrances. Largely prose/specialist judgment; source documents are scanned semi-structured and registry/court systems are human-only (DD-3 / D6=2). Legal quirks differ by micro-market.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.2; opportunity-run DD-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-title-opinion",
+  "type": "procedure",
+  "executability": "prose",
+  "governs_ids": [
+    "act-verify-title",
+    "act-collect-title-docs"
+  ],
+  "satisfies_requirement_ids": [
+    "req-clear-title"
+  ]
+}

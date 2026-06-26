@@ -1,0 +1,12 @@
+{
+  "id": "res-mou",
+  "name": "Buyer Memorandum of Understanding (MoU)",
+  "description": "Signed MoU with the buyer plus a non-refundable buyer token — the first inbound cash on a deal.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "right"
+}

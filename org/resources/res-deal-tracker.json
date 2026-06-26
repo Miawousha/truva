@@ -1,0 +1,14 @@
+{
+  "id": "res-deal-tracker",
+  "name": "Deal tracker / CRM",
+  "description": "System (assumed CRM/deal tracker plus WhatsApp and spreadsheets) holding per-home status across all stages.",
+  "metadata": {
+    "note": "CRM/tracker existence is an assumption; WhatsApp confirmed as dominant channel"
+  },
+  "provenance": {
+    "source": "process-map.md Process 13 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sh-stride",
+  "name": "Stride Ventures",
+  "description": "Venture-debt provider; $1.7M (Rs ~14 crore) debt slug in the Jan 2026 round, financing the working-capital cycle.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "investor"
+}

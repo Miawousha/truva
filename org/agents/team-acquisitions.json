@@ -1,0 +1,13 @@
+{
+  "id": "team-acquisitions",
+  "name": "Acquisitions team",
+  "description": "Wins exclusive seller mandates: sources and qualifies seller leads, pitches the guarantee package, negotiates, and signs the mandate. Led by the Acquisitions Head.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

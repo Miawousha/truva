@@ -1,0 +1,37 @@
+{
+  "id": "da-sign-mandate",
+  "name": "Sign mandate & pay seller token — readiness",
+  "description": "SA-5 (D4=1, D5=2) + SA-6 (D4=1, D5=2). A binding exclusive mandate plus a token payment: a non-human cannot bind the firm or move money, the contract cannot be unsigned, and clause/KYC errors are financially costly and hard to reverse. Agent assembles; humans sign and release funds.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run SA-5, SA-6",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-sign-mandate",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "medium",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "reversibility",
+    "consequence"
+  ],
+  "oversight": "Legal review of the contract draft; finance approval gates the token disbursement (a money-moving checkpoint).",
+  "required_tools": [
+    "contract assembly",
+    "KYC validation",
+    "banking/payments",
+    "finance-approval gate"
+  ],
+  "grounding_doc_ids": [
+    "ka-mandate-template",
+    "ka-guarantee-policy"
+  ]
+}

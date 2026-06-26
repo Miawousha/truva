@@ -1,0 +1,32 @@
+{
+  "id": "da-handover",
+  "name": "Hand over home to buyer — readiness",
+  "description": "PS-1 (D5=5, D6=2). The coordination is fully delegable, but society-membership and utility transfers run through human-only offices and providers with no accessible system (D6=2). access_actuation is the wall.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run PS-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-handover",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Managing membership, utility, and documentation transfers is coordination that can run end to end (PS-1 D5=5).",
+  "required_tools": [
+    "society/utility liaison",
+    "document handover"
+  ],
+  "grounding_doc_ids": []
+}

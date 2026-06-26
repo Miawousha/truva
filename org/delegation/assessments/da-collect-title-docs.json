@@ -1,0 +1,35 @@
+{
+  "id": "da-collect-title-docs",
+  "name": "Collect title documents — readiness",
+  "description": "DD-1 (D5=5, D4=4). The chase is fully delegable, but the documents do not exist until sourced from sellers and societies over WhatsApp and human-only portals (D6=2) — access is the wall, capping it just below autonomous.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run DD-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-collect-title-docs",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Listing/requesting/tracking/chasing documents can run end to end (DD-1 D5=5); a missed item surfaces quickly.",
+  "required_tools": [
+    "WhatsApp API",
+    "document storage",
+    "registry/municipal portals"
+  ],
+  "grounding_doc_ids": [
+    "ka-title-verification"
+  ]
+}

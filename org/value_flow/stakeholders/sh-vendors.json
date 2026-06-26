@@ -1,0 +1,12 @@
+{
+  "id": "sh-vendors",
+  "name": "Renovation vendors and contractors",
+  "description": "Local contractors, tradespeople, photographers, and 3D-tour vendors doing renovation, staging, and media. Supply chain is local and rebuilt per city.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.2, 4.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "supplier"
+}

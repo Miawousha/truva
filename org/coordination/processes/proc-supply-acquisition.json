@@ -1,0 +1,19 @@
+{
+  "id": "proc-supply-acquisition",
+  "name": "Supply Acquisition (Mandate Origination)",
+  "description": "Wins the exclusive seller mandate. A sales grind — every home is a fresh act of persuasion. Process 1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-source-seller-leads",
+    "act-indicative-floor",
+    "act-pitch-mandate",
+    "act-sign-mandate"
+  ],
+  "trigger": "Seller lead enters the pipeline",
+  "beneficiary_stakeholder_id": "sh-seller"
+}

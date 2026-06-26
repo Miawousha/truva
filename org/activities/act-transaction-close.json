@@ -1,0 +1,23 @@
+{
+  "id": "act-transaction-close",
+  "name": "Transaction close and registration",
+  "description": "Complete financing, paperwork, and the legal transfer at the sub-registrar. Parent of loan coordination, NOC, deed prep, registration-readiness, registration, and settlement. 15-60 days after MoU.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 8",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-mou"
+  ],
+  "output_resource_ids": [
+    "res-sale-deed",
+    "res-sale-proceeds"
+  ],
+  "goal_ids": [
+    "goal-fast-sale",
+    "goal-trust-quality"
+  ]
+}

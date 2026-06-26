@@ -1,0 +1,12 @@
+{
+  "id": "res-listing",
+  "name": "Published listing",
+  "description": "The home published on truva.in with differentiated detail, price, configuration, society detail.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 5.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

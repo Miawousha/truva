@@ -1,0 +1,20 @@
+{
+  "id": "act-schedule-vendors",
+  "name": "Engage and schedule renovation vendors",
+  "description": "Assign contractors and tradespeople to the work and schedule them around the prep window. Step 4.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-renovation-scope",
+    "res-vendor-network"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

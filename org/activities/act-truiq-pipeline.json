@@ -1,0 +1,20 @@
+{
+  "id": "act-truiq-pipeline",
+  "name": "Ingest and structure TruIQ data",
+  "description": "Continuously ingest registry records, transaction data, demand signals, occupancy, floor plans, unit attributes, and hyperlocal trends from large unstructured sources, and structure them into the dataset. Process 12.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-engineering",
+  "input_resource_ids": [],
+  "output_resource_ids": [
+    "res-truiq-dataset"
+  ],
+  "goal_ids": [
+    "goal-truiq-moat",
+    "goal-pricing-accuracy"
+  ]
+}

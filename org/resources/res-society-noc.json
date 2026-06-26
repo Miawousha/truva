@@ -1,0 +1,12 @@
+{
+  "id": "res-society-noc",
+  "name": "Society transfer NOC",
+  "description": "The cooperative housing society's No Objection Certificate for the transfer, generally required by the sub-registrar for resale registration.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.3, 8.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "right"
+}

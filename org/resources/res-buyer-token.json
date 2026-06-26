@@ -1,0 +1,12 @@
+{
+  "id": "res-buyer-token",
+  "name": "Buyer non-refundable token",
+  "description": "Non-refundable token paid by the buyer at MoU; first inbound cash on the deal.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "capital"
+}

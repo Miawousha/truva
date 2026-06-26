@@ -1,0 +1,12 @@
+{
+  "id": "goal-multi-city",
+  "name": "Expand to Delhi NCR and Bengaluru",
+  "description": "Stand up new operating micro-markets beyond Mumbai; local valuation data, society relationships, renovation supply chain, legal quirks, and buyer behavior all rebuilt per city. Funded by the Jan 2026 round.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md; truva-model-and-struggles.md #6",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "measure": "Number of profitable operating micro-markets / cities"
+}

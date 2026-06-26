@@ -1,0 +1,16 @@
+{
+  "id": "proc-treasury",
+  "name": "Working Capital and Treasury Management",
+  "description": "Funds and tracks cash tied up in every live home and manages the venture-debt facility. Cross-cutting Process 10.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 10",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-treasury",
+    "act-assemble-cost-ledger"
+  ],
+  "trigger": "Continuous across all live homes"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "act-collect-title-docs",
+  "name": "Collect title and ownership documents",
+  "description": "Gather the chain-of-title documents (sale deeds, title, society share certificate, mutation and property-tax records). Step 3.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-due-diligence",
+  "input_resource_ids": [
+    "res-home-inventory"
+  ],
+  "output_resource_ids": [
+    "res-title-docs"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

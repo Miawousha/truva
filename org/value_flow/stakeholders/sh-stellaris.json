@@ -1,0 +1,12 @@
+{
+  "id": "sh-stellaris",
+  "name": "Stellaris Venture Partners",
+  "description": "Lead investor across every priced round (seed, Series A, Jan 2026 extension).",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "investor"
+}

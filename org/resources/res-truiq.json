@@ -1,0 +1,14 @@
+{
+  "id": "res-truiq",
+  "name": "TruIQ valuation & liquidity engine",
+  "description": "Proprietary valuation and liquidity-intelligence engine. Runs on 50,000+ verified resale transaction datapoints and 1,000+ data points per unit (registry records, past transactions, demand signals, occupancy, floor plans, unit attributes, hyperlocal trends). Claims homes sell 7-10x faster than market average.",
+  "metadata": {
+    "datapoints": "50000+ verified transactions; 1000+ per unit"
+  },
+  "provenance": {
+    "source": "truva-research.md TruIQ; process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "intellectual_property"
+}

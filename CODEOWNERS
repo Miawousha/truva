@@ -1,0 +1,4 @@
+# Every change is reviewed by the repo owner until per-team owners are added.
+# Phase B's `graybox init-repo` scaffold maps owners onto org containment
+# (each team's subtree → that team lead), per substance.md enabler #4.
+* @Miawousha

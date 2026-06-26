@@ -1,0 +1,35 @@
+{
+  "id": "da-truiq-pipeline",
+  "name": "Ingest & structure TruIQ data — readiness",
+  "description": "TP-1 (D1=2, D5=5, D6=1) + TP-2 (D5=5, D6=2) + TP-3 (D5=5, D6=4). The pipeline is fully delegable, but the CORE task is creating structure FROM messy offline unstructured registry records and floor plans — the very data does not exist in accessible form yet (D6=1, lowest). access_actuation is the binding wall on Truva's highest-value AI work; capability/core-fit (D1=2) also presses but is not what the facet names.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TP-1, TP-2, TP-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-truiq-pipeline",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "verifiability"
+  ],
+  "access_actuation_kind": "data_nonexistent",
+  "oversight": "An ingestion-and-structuring pipeline can run end to end (TP-1 D5=5); demand-signal extraction (TP-2 D5=5) likewise; data-quality anomaly detection (TP-3 D5=5) flags for the data team. Surrounds TruIQ; does not replace the estimator.",
+  "required_tools": [
+    "scrapers/connectors",
+    "OCR/extraction",
+    "anomaly detection"
+  ],
+  "grounding_doc_ids": [
+    "ka-truiq-dataset"
+  ]
+}

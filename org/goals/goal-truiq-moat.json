@@ -1,0 +1,12 @@
+{
+  "id": "goal-truiq-moat",
+  "name": "Build and deepen the TruIQ data moat",
+  "description": "Continuously grow and improve the proprietary valuation dataset and engine; part of the new round is earmarked for TruIQ. Keep scarce R&D bandwidth on the core engine.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md; process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "measure": "Dataset coverage/quality and speed-to-sale uplift versus market"
+}

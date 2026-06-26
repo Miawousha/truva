@@ -1,0 +1,34 @@
+{
+  "id": "da-set-floor-target",
+  "name": "Set committed floor & target price — readiness",
+  "description": "PV-3 (D4=2, D5=4). The agent runs the spread math, but committing the guaranteed floor is the irreversible bet a non-human cannot own. Scattered cost inputs (D6=3) keep access medium. NOTE: there is no executable pricing-rule artifact equivalent to a comp-calculator; grounded on TruIQ only — see friction log.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.2; opportunity-run PV-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-set-floor-target",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "consequence",
+    "reversibility"
+  ],
+  "oversight": "PV-3 spread/scenario assistant computes; a human decides which scenario to commit. Likely founder/senior sign-off on the guarantee.",
+  "required_tools": [
+    "TruIQ API",
+    "spread/scenario model"
+  ],
+  "grounding_doc_ids": [
+    "ka-truiq-engine"
+  ]
+}

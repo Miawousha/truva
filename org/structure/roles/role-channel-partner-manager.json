@@ -1,0 +1,17 @@
+{
+  "id": "role-channel-partner-manager",
+  "name": "Channel-partner manager",
+  "metadata": {
+    "status": "unfilled - dedicated role assumed"
+  },
+  "provenance": {
+    "source": "process-map.md Process 11 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Recruit and coordinate the broker / channel-partner network",
+    "Manage partner comms, incentives, attribution"
+  ]
+}

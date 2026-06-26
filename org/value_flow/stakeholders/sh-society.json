@@ -1,0 +1,12 @@
+{
+  "id": "sh-society",
+  "name": "Cooperative housing societies",
+  "description": "The societies that hold share certificates and must issue the transfer NOC. Slow and idiosyncratic; named explicitly as part of why resale is operationally brutal.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.3, 8.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "other"
+}

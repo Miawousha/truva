@@ -1,0 +1,20 @@
+{
+  "id": "act-check-society-dues",
+  "name": "Check society standing and outstanding dues",
+  "description": "Confirm society records, verify no unpaid maintenance dues or violations, and establish the society will issue a transfer NOC at sale. Societies are slow and idiosyncratic. Step 3.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-due-diligence",
+  "input_resource_ids": [
+    "res-home-inventory"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

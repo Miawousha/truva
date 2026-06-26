@@ -1,0 +1,34 @@
+{
+  "id": "da-match-followup",
+  "name": "Match buyers to homes & follow up — readiness",
+  "description": "BM-3 (D5=5) + BM-4 (D5=4). Matching is fully delegable; follow-up is buyer-facing at scale so a tone/timing miss is noticed (relational_stake), and buyer profiles + inventory need consolidation (access medium). Escalate-on-readiness is the human seam.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run BM-3, BM-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-match-followup",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "medium",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "relational_stake",
+  "secondary_constraints": [
+    "access_actuation"
+  ],
+  "oversight": "Internal matching/ranking can run end to end (BM-3 D5=5); follow-up runs autonomously and escalates to a human on a readiness signal (BM-4 D5=4).",
+  "required_tools": [
+    "matching engine",
+    "WhatsApp API",
+    "inventory data"
+  ],
+  "grounding_doc_ids": [
+    "ka-buyer-qual-rubric"
+  ]
+}

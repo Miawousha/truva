@@ -1,0 +1,22 @@
+{
+  "id": "req-buyer-assurance",
+  "name": "Buyer one-year quality assurance",
+  "description": "Each home carries a one-year quality assurance after purchase; Truva resolves buyer-reported quality and maintenance issues.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise; process-map.md 9.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "contractual",
+  "source": "Buyer quality-assurance commitment",
+  "applies_to_ids": [
+    "act-service-assurance",
+    "res-renovated-home"
+  ],
+  "acceptance": "Buyer-reported quality issues within one year are received and resolved.",
+  "verified_by_ids": [
+    "act-service-assurance",
+    "cl-assurance-feedback"
+  ]
+}

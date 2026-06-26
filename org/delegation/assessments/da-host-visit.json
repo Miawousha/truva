@@ -1,0 +1,32 @@
+{
+  "id": "da-host-visit",
+  "name": "Host the property visit — readiness",
+  "description": "VO-2 (briefing) supports an inherently in-person, relationship act — walking a buyer through the home and answering questions face-to-face. The agent can only inform/brief the human host; relational_stake is high and the physical presence (access_actuation low) is unavoidable.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.2; opportunity-run VO-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-host-visit",
+  "autonomy": "inform",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "high"
+  },
+  "binding_constraint": "relational_stake",
+  "secondary_constraints": [
+    "access_actuation"
+  ],
+  "oversight": "Agent generates a host briefing pack (VO-2 D5=4); the host applies judgment in the room. The visit itself is in-person.",
+  "required_tools": [
+    "briefing-pack generator"
+  ],
+  "grounding_doc_ids": [
+    "ka-guarantee-policy"
+  ]
+}

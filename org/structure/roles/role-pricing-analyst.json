@@ -1,0 +1,17 @@
+{
+  "id": "role-pricing-analyst",
+  "name": "Pricing / Valuation analyst",
+  "metadata": {
+    "status": "unfilled - functional role, not a confirmed org-chart title"
+  },
+  "provenance": {
+    "source": "process-map.md Process 2 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Run deal-level TruIQ valuation",
+    "Set guaranteed floor and target sale price; reprice slow movers"
+  ]
+}

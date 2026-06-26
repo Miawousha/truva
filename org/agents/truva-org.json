@@ -1,0 +1,30 @@
+{
+  "id": "truva-org",
+  "name": "Truva (Porch Technologies Pvt Ltd)",
+  "description": "Mumbai-based full-stack resale (secondary-market) home buying and selling platform. Legal entity Porch Technologies Pvt Ltd. Operates across seven Mumbai micro-markets, expanding to Delhi NCR and Bengaluru. Founded 2023.",
+  "metadata": {
+    "hq": "Mumbai",
+    "founded": "2023",
+    "headcount_range": "32-53 (Tracxn ~32 mid-2025; RocketReach ~53)",
+    "legal_entity": "Porch Technologies Pvt Ltd",
+    "website": "truva.in"
+  },
+  "provenance": {
+    "source": "truva-research.md Snapshot/R&D section",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "organization",
+  "composed_of_ids": [
+    "team-acquisitions",
+    "team-pricing",
+    "team-legal",
+    "team-operations",
+    "team-marketing",
+    "team-buyer-experience",
+    "team-engineering",
+    "team-finance",
+    "team-hr"
+  ],
+  "headcount": 53
+}

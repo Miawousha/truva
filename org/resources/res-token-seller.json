@@ -1,0 +1,12 @@
+{
+  "id": "res-token-seller",
+  "name": "Seller upfront token",
+  "description": "Upfront token paid to the seller at mandate signing; cash out before any buyer money arrives.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "capital"
+}

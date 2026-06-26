@@ -1,0 +1,34 @@
+{
+  "id": "da-indicative-floor",
+  "name": "Indicative floor price — readiness",
+  "description": "1.3. The agent can produce the indicative number trivially (TruIQ is executable, access high), but committing a guaranteed floor is the bet the whole model rests on — a non-human lacks the authority to set the number Truva will be held to, and the consequence of a too-high floor is a negative spread. Capability is not the wall.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.3; PV-2 D6=4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-indicative-floor",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "medium",
+    "delegable_authority": "low",
+    "access_actuation": "high",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "consequence"
+  ],
+  "oversight": "Founder/senior sign-off on the guaranteed number before it anchors a mandate pitch.",
+  "required_tools": [
+    "TruIQ API",
+    "pricing model"
+  ],
+  "grounding_doc_ids": [
+    "ka-truiq-engine",
+    "ka-truiq-dataset"
+  ]
+}

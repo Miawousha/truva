@@ -1,0 +1,24 @@
+{
+  "id": "act-sign-mandate",
+  "name": "Sign exclusive mandate and pay seller token",
+  "description": "Sign the exclusive mandate fixing floor price, timeline, rent-coverage and exclusivity; collect seller KYC; finance approves and disburses the upfront token; enter the home into the live pipeline. Step 1.5.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-acquisitions",
+  "input_resource_ids": [
+    "res-guarantee-package",
+    "res-token-seller"
+  ],
+  "output_resource_ids": [
+    "res-mandate-contract",
+    "res-home-inventory"
+  ],
+  "goal_ids": [
+    "goal-working-capital",
+    "goal-gmv"
+  ]
+}

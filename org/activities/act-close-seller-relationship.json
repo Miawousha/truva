@@ -1,0 +1,20 @@
+{
+  "id": "act-close-seller-relationship",
+  "name": "Close out the seller relationship and final payout",
+  "description": "End the rent-coverage obligation at sale, complete the final seller payout, close the mandate. Step 9.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 9.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-finance",
+  "input_resource_ids": [
+    "res-sale-proceeds",
+    "res-mandate-contract"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-working-capital"
+  ]
+}

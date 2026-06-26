@@ -1,0 +1,12 @@
+{
+  "id": "res-renovation-scope",
+  "name": "Renovation scope & budget",
+  "description": "Defined renovation work and budget set against the target spread.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

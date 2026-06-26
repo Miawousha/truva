@@ -1,0 +1,45 @@
+{
+  "id": "truva",
+  "name": "Truva",
+  "description": "Full-stack resale-homes platform (Mumbai). Takes exclusive seller mandates, guarantees a floor price plus rent coverage and a six-month sale window, does legal verification + renovation + staging in-house, prices each unit with the proprietary TruIQ engine, and manages the transaction end to end. Revenue is the spread between the guaranteed floor and the actual sale price; no brokerage fee. Carries price, time, and cash risk per home. ~$18M raised (Stellaris, Orios; $1.7M venture debt from Stride). ~32-53 staff.",
+  "metadata": {},
+  "structure": {
+    "id": "structure",
+    "name": "Structure",
+    "metadata": {},
+    "configuration_type": "entrepreneurial"
+  },
+  "value_flow": {
+    "id": "value_flow",
+    "name": "Value Flow",
+    "metadata": {},
+    "value_proposition": "To sellers: sell your home fast at a guaranteed price, zero commission, with rent covered until it sells. To buyers: a handpicked, legally-clean, renovated, fairly-priced home with one-year quality assurance. Truva sells relief from a slow, emotional, untrustworthy resale process by carrying the price, time, and cash risk itself.",
+    "revenue_logic": "Transaction-driven spread, not brokerage. Truva guarantees the seller a floor price and sells slightly above it; the spread between the guaranteed price and the actual sale price is the entire revenue line, and must cover renovation, staging, legal, rent, token cost of capital, marketing, and ops, and still profit.",
+    "cost_logic": "Capital- and operations-intensive. Per home: seller token, renovation and staging spend, monthly rent to the seller, legal/verification, marketing, ops staff — all outbound before any buyer money arrives. Working capital scales with deal volume; financed partly by venture debt. Margin is squeezed from both ends (seller floor up, buyer price down) with costs pushing from underneath."
+  },
+  "coordination": {
+    "id": "coordination",
+    "name": "Coordination",
+    "metadata": {}
+  },
+  "capability": {
+    "id": "capability",
+    "name": "Capability",
+    "metadata": {}
+  },
+  "governance": {
+    "id": "governance",
+    "name": "Governance",
+    "metadata": {}
+  },
+  "delegation": {
+    "id": "delegation",
+    "name": "Delegation",
+    "metadata": {}
+  },
+  "knowledge": {
+    "id": "knowledge",
+    "name": "Knowledge",
+    "metadata": {}
+  }
+}

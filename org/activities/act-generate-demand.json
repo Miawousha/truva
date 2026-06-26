@@ -1,0 +1,22 @@
+{
+  "id": "act-generate-demand",
+  "name": "Generate buyer demand for the home",
+  "description": "Market the live listing through digital channels, the buyer database, channel partners, and brokers. Truva must generate demand actively rather than rely on portal traffic. Step 5.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 5.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-marketing",
+  "input_resource_ids": [
+    "res-listing",
+    "res-channel-network"
+  ],
+  "output_resource_ids": [
+    "res-buyer-lead"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

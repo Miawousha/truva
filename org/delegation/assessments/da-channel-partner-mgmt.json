@@ -1,0 +1,34 @@
+{
+  "id": "da-channel-partner-mgmt",
+  "name": "Channel-partner & broker management — readiness",
+  "description": "CP-1 (D5=3, D6=3; conf low — could run unattended once templated) + CP-2 (D5=5, D6=2, D4=2 attribution determines partner payments) + CP-3 (D6=2). Partner data is informal and attribution determines money owed; access_actuation binds, with the relationship and payment-accuracy pressing.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run CP-1, CP-2, CP-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-channel-partner-mgmt",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake",
+    "delegable_authority"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Comms/broadcast assistant generates and sends partner updates; a human approves outbound content before broadcast (CP-1 D5=3). Lead intake/attribution (CP-2 D5=5) can run end to end; performance summaries (CP-3) reviewed before guiding decisions.",
+  "required_tools": [
+    "WhatsApp broadcast",
+    "attribution tracker",
+    "partner CRM"
+  ],
+  "grounding_doc_ids": []
+}

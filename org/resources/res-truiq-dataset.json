@@ -1,0 +1,12 @@
+{
+  "id": "res-truiq-dataset",
+  "name": "TruIQ valuation dataset",
+  "description": "The maintained corpus of structured valuation data feeding TruIQ: 50,000+ verified transaction datapoints, 1,000+ per unit. Continuously ingested from registry/municipal sources, transaction records, and demand signals.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

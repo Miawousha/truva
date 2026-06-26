@@ -1,0 +1,12 @@
+{
+  "id": "res-listing-media",
+  "name": "Listing media set",
+  "description": "Professional photos, video, and 3D tour for a home, plus differentiated detail (light/noise scores).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.4, 5.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sh-angels",
+  "name": "Operator angel investors",
+  "description": "Operator angels from consumer-internet and home-services backgrounds, bringing relevant operating experience.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "investor"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "act-run-valuation",
+  "name": "Run unit-level TruIQ valuation",
+  "description": "TruIQ ingests ~1,000 data points for the specific unit and produces a valuation with a confidence read. Step 2.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-pricing",
+  "input_resource_ids": [
+    "res-truiq",
+    "res-truiq-dataset"
+  ],
+  "output_resource_ids": [
+    "res-valuation"
+  ],
+  "goal_ids": [
+    "goal-pricing-accuracy",
+    "goal-truiq-moat"
+  ]
+}

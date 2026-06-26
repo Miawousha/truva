@@ -1,0 +1,12 @@
+{
+  "id": "res-process-map",
+  "name": "Process map (operating model documentation)",
+  "description": "Structured map of Truva's 14 core processes and their steps — the descriptive baseline of how the business runs today.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

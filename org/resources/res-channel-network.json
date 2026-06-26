@@ -1,0 +1,12 @@
+{
+  "id": "res-channel-network",
+  "name": "Channel-partner & broker network",
+  "description": "Broker and channel-partner relationships that feed both seller mandates and buyer demand.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 11",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "service"
+}

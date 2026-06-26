@@ -1,0 +1,17 @@
+{
+  "id": "goal-fast-sale",
+  "name": "Sell each home fast (around 45 days average)",
+  "description": "Keep the average time-to-sell low; reported average ~45 days (16 prep + 19 to buyer + close). Speed protects the spread and the cash cycle.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md How a deal flows",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "target": {
+    "metric": "average time to sell",
+    "value": 45,
+    "unit": "days",
+    "direction": "at_most"
+  }
+}

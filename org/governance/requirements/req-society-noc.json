@@ -1,0 +1,21 @@
+{
+  "id": "req-society-noc",
+  "name": "Society transfer NOC for registration",
+  "description": "A cooperative society's transfer No Objection Certificate, with dues cleared, is generally required by the sub-registrar for resale registration.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.3, 8.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "regulatory",
+  "source": "Cooperative housing society bylaws / sub-registrar practice",
+  "applies_to_ids": [
+    "act-obtain-noc",
+    "act-check-society-dues"
+  ],
+  "acceptance": "A valid society transfer NOC is obtained and dues are cleared.",
+  "verified_by_ids": [
+    "act-obtain-noc"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "act-set-floor-target",
+  "name": "Set committed guaranteed floor and target sale price",
+  "description": "Commitment-stage step: convert the TruIQ valuation into the contractually committed guaranteed floor written into the mandate, plus the internal target sale price, set against expected renovation/holding cost and target spread with senior/founder sign-off on the guarantee. Step 2.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.2",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "responsible_agent_id": "team-pricing",
+  "input_resource_ids": [
+    "res-valuation",
+    "res-pricing-model"
+  ],
+  "output_resource_ids": [
+    "res-valuation"
+  ],
+  "goal_ids": [
+    "goal-positive-spread",
+    "goal-pricing-accuracy"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "act-match-followup",
+  "name": "Match buyers to homes and follow up",
+  "description": "Match qualified buyers to suitable live homes, share listings, and run high-volume follow-up to keep prospects warm. Step 6.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 6.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-buyer-lead",
+    "res-listing"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "cap-renovation-ops",
+  "name": "Renovation, staging, and prep operations",
+  "description": "Inspect, scope, renovate, stage, and produce listing media within the ~16-day prep window, against a fixed spread, through a local vendor network. Resists standardization.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3.5, 4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "held_by_agent_ids": [
+    "team-operations"
+  ],
+  "activity_ids": [
+    "act-physical-inspection",
+    "act-scope-renovation",
+    "act-schedule-vendors",
+    "act-execute-renovation",
+    "act-stage-media"
+  ],
+  "role_ids": [
+    "role-renovation-lead",
+    "role-field-inspector"
+  ]
+}

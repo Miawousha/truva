@@ -1,0 +1,22 @@
+{
+  "id": "req-kyc",
+  "name": "KYC on seller and buyer",
+  "description": "Identity verification (KYC) on the seller (at mandate/token) and buyer (at MoU) before binding agreements and money movement.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5, 7.4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "regulatory",
+  "source": "Indian KYC / AML obligations",
+  "applies_to_ids": [
+    "act-sign-mandate",
+    "act-sign-mou"
+  ],
+  "acceptance": "Valid KYC on file for both parties before binding and payment.",
+  "verified_by_ids": [
+    "act-sign-mandate",
+    "act-sign-mou"
+  ]
+}

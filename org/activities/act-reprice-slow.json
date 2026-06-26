@@ -1,0 +1,23 @@
+{
+  "id": "act-reprice-slow",
+  "name": "Reprice slow-moving homes",
+  "description": "For homes not selling on schedule, review the asking price against fresh signals and the approaching six-month guarantee, and revise the listed price. Step 2.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-pricing",
+  "input_resource_ids": [
+    "res-deal-tracker",
+    "res-truiq"
+  ],
+  "output_resource_ids": [
+    "res-listing"
+  ],
+  "goal_ids": [
+    "goal-six-month-guarantee",
+    "goal-working-capital"
+  ]
+}

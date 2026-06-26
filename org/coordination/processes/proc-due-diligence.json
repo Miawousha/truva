@@ -1,0 +1,24 @@
+{
+  "id": "proc-due-diligence",
+  "name": "Legal and Physical Due Diligence",
+  "description": "Verifies the home is legally clean and physically sound before renovation spend. Part of the ~16-day prep phase. Process 3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-collect-title-docs",
+    "act-verify-title",
+    "act-check-society-dues",
+    "act-verify-seller-loan",
+    "act-physical-inspection",
+    "act-due-diligence"
+  ],
+  "trigger": "Mandate signed; prep phase begins",
+  "cycle_time": {
+    "value": 16,
+    "unit": "days"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act-scope-renovation",
+  "name": "Scope renovation and set budget",
+  "description": "Define renovation work from minor repairs to fuller refurbishment and set a budget against the target spread. Step 4.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-condition-report"
+  ],
+  "output_resource_ids": [
+    "res-renovation-scope"
+  ],
+  "goal_ids": [
+    "goal-positive-spread"
+  ]
+}

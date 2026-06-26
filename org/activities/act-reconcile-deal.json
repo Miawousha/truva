@@ -1,0 +1,24 @@
+{
+  "id": "act-reconcile-deal",
+  "name": "Reconcile deal economics",
+  "description": "Reconcile actual costs against the modeled economics and prove the spread positive or negative once the sale settles. Step 8.6 (analytical half).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "responsible_agent_id": "team-finance",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-sale-proceeds",
+    "res-cost-ledger"
+  ],
+  "output_resource_ids": [
+    "res-cost-ledger"
+  ],
+  "goal_ids": [
+    "goal-positive-spread",
+    "goal-gmv"
+  ]
+}

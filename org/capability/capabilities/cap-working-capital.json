@@ -1,0 +1,22 @@
+{
+  "id": "cap-working-capital",
+  "name": "Working-capital and risk financing",
+  "description": "Fund and manage the cash deployed per live home (token, renovation, rent, marketing) and the venture-debt facility, holding price/time/cash risk on the balance sheet. Keep the cash cycle financeable as volume grows.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 10; truva-model-and-struggles.md #1",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "held_by_agent_ids": [
+    "team-finance"
+  ],
+  "activity_ids": [
+    "act-treasury",
+    "act-assemble-cost-ledger",
+    "act-close-seller-relationship"
+  ],
+  "role_ids": [
+    "role-head-strategy-capital"
+  ]
+}

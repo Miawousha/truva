@@ -1,0 +1,15 @@
+{
+  "id": "team-pricing",
+  "name": "Pricing and valuation team",
+  "description": "Applies TruIQ at the deal level: runs unit valuation, sets the guaranteed floor and target sale price, reprices slow movers.",
+  "metadata": {
+    "note": "Existence/name inferred, not directly attested."
+  },
+  "provenance": {
+    "source": "process-map.md Process 2",
+    "confidence": "medium",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

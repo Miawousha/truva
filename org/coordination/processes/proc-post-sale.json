@@ -1,0 +1,18 @@
+{
+  "id": "proc-post-sale",
+  "name": "Post-Sale Service and Quality Assurance",
+  "description": "Honors the buyer guarantee and closes out the seller relationship. One-year assurance period. Process 9.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 9",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-handover",
+    "act-service-assurance",
+    "act-close-seller-relationship"
+  ],
+  "trigger": "Registered sale",
+  "beneficiary_stakeholder_id": "sh-buyer"
+}

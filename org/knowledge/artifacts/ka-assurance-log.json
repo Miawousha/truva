@@ -1,0 +1,18 @@
+{
+  "id": "ka-assurance-log",
+  "name": "Buyer-assurance claim log (record)",
+  "description": "Evidence of buyer-reported quality issues during the one-year assurance. A record, not a defining document. Likely logged informally if at all — the structured dataset to analyze does not yet exist (PS-3 / D6=2). Tacit/uncaptured.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 9.2; opportunity-run PS-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-assurance-log",
+  "type": "record",
+  "executability": "tacit",
+  "governs_ids": [],
+  "satisfies_requirement_ids": [
+    "req-buyer-assurance"
+  ]
+}

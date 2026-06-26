@@ -1,0 +1,15 @@
+{
+  "id": "unit-pricing",
+  "name": "Pricing & Valuation",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-pricing",
+  "role_ids": [
+    "role-pricing-analyst"
+  ],
+  "coordination_mechanism": "standardization_of_output"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cl-pricing-accuracy",
+  "name": "Pricing-accuracy feedback (guaranteed vs final)",
+  "description": "At settlement the realized spread is reconciled against modeled economics; the variance feeds back to pricing and treasury. One mispriced micro-market quietly bleeds margin. TC-7.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6; truva-model-and-struggles.md #2",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "monitored_id": "goal-pricing-accuracy",
+  "metric": "modeled/guaranteed price versus final sale price, per micro-market",
+  "corrective_activity_id": "act-reconcile-deal",
+  "frequency": "per deal at close"
+}

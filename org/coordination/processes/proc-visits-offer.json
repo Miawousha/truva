@@ -1,0 +1,23 @@
+{
+  "id": "proc-visits-offer",
+  "name": "Property Visits and Offer Conversion",
+  "description": "Moves a matched buyer through a visit to a signed MoU. ~19 days from listing to a finalized buyer. Process 7.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 7",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-schedule-visit",
+    "act-host-visit",
+    "act-negotiate-buyer",
+    "act-sign-mou"
+  ],
+  "trigger": "Matched, interested buyer",
+  "beneficiary_stakeholder_id": "sh-buyer",
+  "cycle_time": {
+    "value": 19,
+    "unit": "days"
+  }
+}

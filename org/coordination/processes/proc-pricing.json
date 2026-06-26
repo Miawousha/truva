@@ -1,0 +1,17 @@
+{
+  "id": "proc-pricing",
+  "name": "Pricing and Valuation (TruIQ Application)",
+  "description": "Sets and revises the numbers a deal lives or dies on. Process 2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-run-valuation",
+    "act-set-floor-target",
+    "act-reprice-slow"
+  ],
+  "trigger": "Qualified property needs a number"
+}

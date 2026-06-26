@@ -1,0 +1,13 @@
+{
+  "id": "team-engineering",
+  "name": "Engineering, data and ML team",
+  "description": "Builds and maintains TruIQ and the truva.in product stack; ingests and structures valuation data. Small and young (first dedicated engineer ~April 2024); hiring an ML/data bench. Led via the CTO and Engineering Lead roles.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md R&D; process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

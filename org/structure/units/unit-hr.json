@@ -1,0 +1,13 @@
+{
+  "id": "unit-hr",
+  "name": "People & Expansion",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 14",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-hr",
+  "role_ids": [],
+  "coordination_mechanism": "mutual_adjustment"
+}

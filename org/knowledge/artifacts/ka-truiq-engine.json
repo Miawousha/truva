@@ -1,0 +1,22 @@
+{
+  "id": "ka-truiq-engine",
+  "name": "TruIQ valuation engine",
+  "description": "The runnable valuation procedure: input unit attributes, output a valuation with a confidence read. Executable — the agent can call it. Its proprietary core is NOT for automation/replacement.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md TruIQ; opportunity-list.md TruIQ flag",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-truiq",
+  "type": "procedure",
+  "executability": "executable",
+  "source_ref": "truva.in product stack (proprietary)",
+  "governs_ids": [
+    "act-run-valuation",
+    "act-indicative-floor",
+    "act-set-floor-target",
+    "act-reprice-slow"
+  ],
+  "satisfies_requirement_ids": []
+}

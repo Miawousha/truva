@@ -1,0 +1,21 @@
+{
+  "id": "act-sign-mou",
+  "name": "Sign the MoU and collect buyer token",
+  "description": "Sign the Memorandum of Understanding and collect the non-refundable buyer token — first inbound cash on the deal. Step 7.4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-buyer-token"
+  ],
+  "output_resource_ids": [
+    "res-mou"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

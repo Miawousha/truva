@@ -1,0 +1,23 @@
+{
+  "id": "act-build-listing",
+  "name": "Build the listing",
+  "description": "Assemble the listing with differentiated detail (light score, noise rating, 3D tour, pro photos/video) plus price, configuration, society detail, and publish on truva.in. Step 5.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 5.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-marketing",
+  "input_resource_ids": [
+    "res-listing-media",
+    "res-condition-report",
+    "res-valuation"
+  ],
+  "output_resource_ids": [
+    "res-listing"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

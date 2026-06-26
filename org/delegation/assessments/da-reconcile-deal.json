@@ -1,0 +1,32 @@
+{
+  "id": "da-reconcile-deal",
+  "name": "Reconcile deal economics — readiness",
+  "description": "TC-7 (D4=2, D5=4). Cost reconciliation and variance commentary run largely unattended; finance reviews the summary. Cost data is scattered (D6=2), so access_actuation binds.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-7",
+    "confidence": "medium",
+    "last_verified": "2026-06-19"
+  },
+  "activity_id": "act-reconcile-deal",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Reconciliation and variance commentary run largely unattended (TC-7 D5=4); finance reviews the summary.",
+  "required_tools": [
+    "accounting system",
+    "cost-ledger access"
+  ],
+  "grounding_doc_ids": [
+    "ka-cost-ledger"
+  ]
+}

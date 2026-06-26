@@ -1,0 +1,23 @@
+{
+  "id": "act-due-diligence",
+  "name": "Legal and physical due diligence",
+  "description": "Verify the home is legally clean and physically sound before committing renovation spend. Parent of collection, title verification, society check, loan check, and inspection. Part of the ~16-day prep phase.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "input_resource_ids": [
+    "res-home-inventory"
+  ],
+  "output_resource_ids": [
+    "res-title-opinion",
+    "res-condition-report"
+  ],
+  "goal_ids": [
+    "goal-trust-quality",
+    "goal-fast-sale"
+  ]
+}

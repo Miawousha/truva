@@ -1,0 +1,30 @@
+{
+  "id": "da-build-truiq",
+  "name": "Build & maintain TruIQ / product — readiness",
+  "description": "TP-4 (D1=5, D4=4, D5=3, D6=5 — the cleanest data-readiness on the board). The codebase and tooling already exist and are directly accessible (access high); the cap is that code must be reviewed before it commits, so the engineer verifies before merge. verifiability binds, lightly. Keep scarce R&D bandwidth on TruIQ.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TP-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-build-truiq",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "high",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "verifiability",
+  "secondary_constraints": [],
+  "oversight": "Generative coding assistance; an engineer reviews and approves code before it commits (TP-4 D5=3). Tests, review, and the developer catch errors.",
+  "required_tools": [
+    "coding assistant",
+    "codebase access",
+    "CI/tests"
+  ],
+  "grounding_doc_ids": []
+}

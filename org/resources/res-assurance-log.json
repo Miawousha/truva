@@ -1,0 +1,14 @@
+{
+  "id": "res-assurance-log",
+  "name": "Buyer-assurance claim record",
+  "description": "Record of buyer-reported quality/maintenance issues during the one-year assurance and their resolution; likely logged informally if at all.",
+  "metadata": {
+    "note": "structured log likely does not exist yet (D6=2 for PS-3)"
+  },
+  "provenance": {
+    "source": "process-map.md 9.2; opportunity-run scores-d6 PS-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

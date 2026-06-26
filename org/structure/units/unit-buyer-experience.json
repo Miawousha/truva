@@ -1,0 +1,15 @@
+{
+  "id": "unit-buyer-experience",
+  "name": "Buyer Experience",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 6, 7",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-buyer-experience",
+  "role_ids": [
+    "role-buyer-experience-lead"
+  ],
+  "coordination_mechanism": "direct_supervision"
+}

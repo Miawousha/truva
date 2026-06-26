@@ -1,0 +1,12 @@
+{
+  "id": "res-renovated-home",
+  "name": "Renovated, staged home",
+  "description": "A verified home after renovation and staging, sale-ready.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.3, 4.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "material"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "act-execute-renovation",
+  "name": "Execute and supervise renovation",
+  "description": "Vendors carry out the work; Truva supervises quality and progress and signs off completion. Overruns erode the spread; quality issues surface later under the buyer assurance. Step 4.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-renovation-scope",
+    "res-vendor-network",
+    "res-working-capital"
+  ],
+  "output_resource_ids": [
+    "res-renovated-home"
+  ],
+  "goal_ids": [
+    "goal-positive-spread",
+    "goal-trust-quality"
+  ]
+}

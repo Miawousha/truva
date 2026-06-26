@@ -1,0 +1,35 @@
+{
+  "id": "da-close-seller-relationship",
+  "name": "Close seller relationship & final payout — readiness",
+  "description": "PS-4 (D4=1, D5=2). Ending the rent obligation and closing the mandate is routine, but the final seller payout is an irreversible money transfer a non-human cannot authorize. delegable_authority binds.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run PS-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-close-seller-relationship",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "reversibility",
+    "consequence"
+  ],
+  "oversight": "Completes the final seller payout (PS-4 D4=1, D5=2); a money-disbursement step gates the flow with a finance checkpoint.",
+  "required_tools": [
+    "accounting system",
+    "banking",
+    "finance-approval gate"
+  ],
+  "grounding_doc_ids": [
+    "ka-mandate-template"
+  ]
+}

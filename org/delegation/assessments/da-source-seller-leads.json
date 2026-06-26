@@ -1,0 +1,36 @@
+{
+  "id": "da-source-seller-leads",
+  "name": "Source & qualify seller leads — readiness",
+  "description": "SA-1/SA-2. D1=4-5, D2=3-4, D5=4, D6=2. The wall is access_actuation: leads are scattered across website/WhatsApp/referrals/broker tips and public ownership data sits behind messy human-only registry systems, AND the qualification rubric is tacit. Codify the rubric and consolidate intake to lift this.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run SA-1, SA-2 (D5=4, D6=2)",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-source-seller-leads",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "A rep consumes the enriched fact sheet and qualification read rather than approving each one; a borderline score may need review.",
+  "required_tools": [
+    "WhatsApp API",
+    "website lead form",
+    "registry/ownership enrichment",
+    "CRM/lead tracker"
+  ],
+  "grounding_doc_ids": [
+    "ka-seller-qual-rubric"
+  ]
+}

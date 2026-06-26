@@ -1,0 +1,12 @@
+{
+  "id": "res-cost-ledger",
+  "name": "Per-home cost ledger",
+  "description": "Per-home record of token, renovation, staging, rent, marketing, fees — reconciled against modeled economics at close.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6, Process 10",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

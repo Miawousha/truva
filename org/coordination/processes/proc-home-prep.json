@@ -1,0 +1,22 @@
+{
+  "id": "proc-home-prep",
+  "name": "Home Preparation (Renovation and Staging)",
+  "description": "Turns a verified home into a sale-ready, staged product. Part of the ~16-day prep phase. Process 4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 4; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-scope-renovation",
+    "act-schedule-vendors",
+    "act-execute-renovation",
+    "act-stage-media"
+  ],
+  "trigger": "Clear title; home cleared for renovation",
+  "cycle_time": {
+    "value": 16,
+    "unit": "days"
+  }
+}

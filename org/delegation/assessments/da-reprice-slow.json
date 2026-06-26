@@ -1,0 +1,36 @@
+{
+  "id": "da-reprice-slow",
+  "name": "Reprice slow-moving homes — readiness",
+  "description": "PV-4 (D5=3, D6=2). Detecting slow movers can run unattended; the price change needs approval, and the inputs (days-on-market, visit/offer activity) live in informal spreadsheets, so access_actuation is the binding wall on the action half.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.3; opportunity-run PV-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-reprice-slow",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "low",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "delegable_authority"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Monitor flags autonomously (see slow-mover control loop) but a human approves the revised price before repricing.",
+  "required_tools": [
+    "days-on-market feed",
+    "TruIQ API",
+    "deal tracker"
+  ],
+  "grounding_doc_ids": [
+    "ka-truiq-engine",
+    "ka-deal-status"
+  ]
+}

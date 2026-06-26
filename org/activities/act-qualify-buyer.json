@@ -1,0 +1,21 @@
+{
+  "id": "act-qualify-buyer",
+  "name": "Qualify the buyer",
+  "description": "Confirm the buyer's budget, financing intent (cash or loan), seriousness, and timeline. Step 6.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 6.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-buyer-lead"
+  ],
+  "output_resource_ids": [
+    "res-buyer-lead"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

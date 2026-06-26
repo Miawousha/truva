@@ -1,0 +1,33 @@
+{
+  "id": "da-capture-buyer-leads",
+  "name": "Capture & centralize buyer leads — readiness",
+  "description": "BM-1 (D5=5, D6=2). The work is fully delegable internal data structuring, but buyer enquiries are scattered across website/WhatsApp/ads/partners as unstructured threads (D6=2). access_actuation is the only wall — consolidate intake and it goes autonomous.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run BM-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-capture-buyer-leads",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Capturing and structuring leads into a pipeline is internal data work that can run end to end (BM-1 D5=5); the cap is purely data access.",
+  "required_tools": [
+    "WhatsApp API",
+    "ad-platform webhooks",
+    "CRM"
+  ],
+  "grounding_doc_ids": [
+    "ka-buyer-qual-rubric"
+  ]
+}

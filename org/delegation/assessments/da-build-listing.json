@@ -1,0 +1,31 @@
+{
+  "id": "da-build-listing",
+  "name": "Build the listing — readiness",
+  "description": "LM-1 (D1=5, D4=4, D5=3, D6=4). Clean text-generation with accessible inputs; the only cap is that it is public-facing (the one-year assurance is downstream of listing accuracy) so a human approves before publish. consequence binds lightly.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run LM-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-build-listing",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "high",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "consequence",
+  "secondary_constraints": [],
+  "oversight": "Generates the public-facing listing write-up; a human approves before it goes live, and price/society facts get a quick check (LM-1 D5=3).",
+  "required_tools": [
+    "listing CMS",
+    "attribute data"
+  ],
+  "grounding_doc_ids": [
+    "ka-condition-report"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "res-buyer-lead",
+  "name": "Buyer lead / qualified buyer profile",
+  "description": "Buyer enquiry with requirements (budget, micro-market, configuration, timeline, financing intent), captured and qualified.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 6.1, 6.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

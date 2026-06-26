@@ -1,0 +1,33 @@
+{
+  "id": "da-scope-renovation",
+  "name": "Scope renovation & budget — readiness",
+  "description": "HP-1 (D1=5, D5=3, D6=4). Clean structured task with good inputs once the condition report is in hand; committing a renovation budget against a fixed spread is a spend decision a human approves. delegable_authority binds (committing money), not capability or data.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run HP-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-scope-renovation",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "high",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "consequence"
+  ],
+  "oversight": "Agent drafts scope and budget against the spread; a human approves the budget before work is committed (HP-1 D5=3).",
+  "required_tools": [
+    "condition-report input",
+    "cost database"
+  ],
+  "grounding_doc_ids": [
+    "ka-condition-report"
+  ]
+}

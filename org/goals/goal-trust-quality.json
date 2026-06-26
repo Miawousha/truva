@@ -1,0 +1,12 @@
+{
+  "id": "goal-trust-quality",
+  "name": "Deliver legally-clean, quality-assured homes and earn seller/buyer trust",
+  "description": "Deliver homes that are handpicked, legally clean, renovated, fairly priced, and backed by a one-year quality assurance, so that sellers and buyers trust Truva over a conventional broker.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "measure": "Assurance-claim rate and seller/buyer satisfaction; deals won versus a broker"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "act-source-seller-leads",
+  "name": "Source and qualify seller leads",
+  "description": "Generate a pipeline of homeowners considering a sale (digital marketing, sell funnel, referrals, channel-partner tips), confirm the home is in a target micro-market, establish the seller is genuine and motivated, and gather first-pass property facts. Covers steps 1.1-1.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.1, 1.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-acquisitions",
+  "input_resource_ids": [
+    "res-channel-network"
+  ],
+  "output_resource_ids": [
+    "res-seller-lead"
+  ],
+  "goal_ids": [
+    "goal-multi-city",
+    "goal-trust-quality"
+  ]
+}

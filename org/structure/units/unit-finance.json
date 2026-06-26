@@ -1,0 +1,14 @@
+{
+  "id": "unit-finance",
+  "name": "Finance & Treasury",
+  "metadata": {},
+  "provenance": {
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-finance",
+  "role_ids": [
+    "role-head-strategy-capital"
+  ],
+  "coordination_mechanism": "standardization_of_output"
+}

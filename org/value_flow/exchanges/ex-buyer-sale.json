@@ -1,0 +1,16 @@
+{
+  "id": "ex-buyer-sale",
+  "name": "Truva sells the renovated home to the buyer",
+  "description": "Truva provides a renovated, legally-clean, quality-assured home; the buyer pays the sale price (plus a non-refundable token at MoU). The sale proceeds realize Truva's spread.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.4, 8.6",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "team-buyer-experience",
+  "receiver_stakeholder_id": "sh-buyer",
+  "provided_resource_id": "res-renovated-home",
+  "returned_resource_id": "res-sale-proceeds",
+  "direction": "org_to_stakeholder"
+}

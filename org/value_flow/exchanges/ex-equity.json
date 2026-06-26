@@ -1,0 +1,19 @@
+{
+  "id": "ex-equity",
+  "name": "Investors fund equity rounds",
+  "description": "Stellaris (lead) and Orios funded the seed ($3M), Series A ($6.32M), and Jan 2026 extension ($7.3M equity) in exchange for equity. ~$18M raised total; valuation ~$31.6M at Series A.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "truva-org",
+  "receiver_stakeholder_id": "sh-stellaris",
+  "provided_resource_id": "res-working-capital",
+  "direction": "stakeholder_to_org",
+  "amount": {
+    "value": 18,
+    "unit": "USD million"
+  }
+}

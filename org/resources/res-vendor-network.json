@@ -1,0 +1,12 @@
+{
+  "id": "res-vendor-network",
+  "name": "Renovation vendor / contractor network",
+  "description": "Local contractors and tradespeople for renovation and staging; supply chain is local and rebuilt per city.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "service"
+}

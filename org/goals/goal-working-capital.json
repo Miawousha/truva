@@ -1,0 +1,12 @@
+{
+  "id": "goal-working-capital",
+  "name": "Keep the working-capital cycle financeable as volume grows",
+  "description": "Doubling deal volume roughly doubles working capital tied up; keep the cash conversion cycle from stretching faster than the balance sheet.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md #1; process-map.md Process 10",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "measure": "Cash tied up per live home and cash-conversion-cycle length versus financing capacity"
+}

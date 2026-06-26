@@ -1,0 +1,34 @@
+{
+  "id": "da-generate-demand",
+  "name": "Generate buyer demand (marketing) — readiness",
+  "description": "LM-2 (D4=5, D5=3) + LM-3 (D5=3, D6=2). Content is subjective and disposable; the cap is public-facing publish and, for budget moves, a spend approval. consequence (public brand surface) binds the content; spend authority is secondary.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run LM-2, LM-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-generate-demand",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "consequence",
+  "secondary_constraints": [
+    "delegable_authority"
+  ],
+  "oversight": "Generates ad/social/WhatsApp content; a human approves before publish (LM-2 D5=3). Channel/budget allocation (LM-3) recommends spend shifts; a human approves before budget moves.",
+  "required_tools": [
+    "ad-platform APIs",
+    "WhatsApp broadcast",
+    "spend-cap gate"
+  ],
+  "grounding_doc_ids": [
+    "ka-guarantee-policy"
+  ]
+}

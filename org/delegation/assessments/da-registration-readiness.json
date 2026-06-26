@@ -1,0 +1,33 @@
+{
+  "id": "da-registration-readiness",
+  "name": "Registration-readiness check — readiness",
+  "description": "TC-5 (D4=1, D5=4, D6=3). A missed gap is exactly the irreversible failure this gate exists to prevent, so although the check is delegable the principal must be able to TRUST the all-clear — verifiability of the agent's own completeness verdict is the binding wall before a human relies on it at the registrar.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-5",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-registration-readiness",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "medium",
+    "delegable_authority": "medium",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "verifiability",
+  "secondary_constraints": [
+    "consequence"
+  ],
+  "oversight": "Verification and gap-flagging run unattended (TC-5 D5=4); humans act on the flags. This is the final accuracy gate before the sub-registrar (D4=1).",
+  "required_tools": [
+    "document checklist",
+    "consistency checker"
+  ],
+  "grounding_doc_ids": [
+    "ka-deed-stampduty"
+  ]
+}

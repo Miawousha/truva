@@ -1,0 +1,36 @@
+{
+  "id": "da-obtain-noc",
+  "name": "Obtain society NOC & clear dues — readiness",
+  "description": "TC-3 (D5=4, D6=1, D4=2). NOC and dues clearance sit behind slow, idiosyncratic human-only society offices with no digital interface — the lowest data-readiness. access_actuation is the hard wall; clearing dues is a money action (delegable_authority secondary).",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-obtain-noc",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "low",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "delegable_authority",
+    "relational_stake"
+  ],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Preparing, tracking, and chasing the NOC can run largely unattended (TC-3 D5=4); submitting an application and clearing dues (money) may warrant a check.",
+  "required_tools": [
+    "society liaison",
+    "application prep",
+    "payments"
+  ],
+  "grounding_doc_ids": [
+    "ka-title-verification"
+  ]
+}

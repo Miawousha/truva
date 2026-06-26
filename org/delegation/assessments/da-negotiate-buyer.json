@@ -1,0 +1,31 @@
+{
+  "id": "da-negotiate-buyer",
+  "name": "Negotiate & confirm the buyer — readiness",
+  "description": "VO-4 (D5=4). Internal negotiation support is advisory; the negotiation on a buyer's largest purchase is a human relationship and a price commitment below target needs authority. relational_stake binds.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run VO-4; process-map.md 7.3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-negotiate-buyer",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "medium",
+    "delegable_authority": "low",
+    "access_actuation": "medium",
+    "relational_stake": "high"
+  },
+  "binding_constraint": "relational_stake",
+  "secondary_constraints": [
+    "delegable_authority"
+  ],
+  "oversight": "Agent summarizes offer history and suggests a negotiation position (VO-4 D5=4); the rep decides and negotiates. Senior sign-off where price moves below target.",
+  "required_tools": [
+    "offer-history view",
+    "target-price store"
+  ],
+  "grounding_doc_ids": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "role-cto",
+  "name": "Chief Technology Officer",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Founders",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Set product and engineering direction",
+    "Own TruIQ strategy and build-versus-buy decisions"
+  ]
+}

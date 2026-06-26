@@ -1,0 +1,22 @@
+{
+  "id": "act-close-seller-loan",
+  "name": "Close existing seller loan and release documents",
+  "description": "Ensure the seller's existing home loan is paid off and the lender releases the original property documents. Step 8.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-finance",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-working-capital"
+  ],
+  "output_resource_ids": [
+    "res-title-docs"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

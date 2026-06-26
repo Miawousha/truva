@@ -1,0 +1,22 @@
+{
+  "id": "req-venture-debt-covenants",
+  "name": "Venture-debt servicing and reporting",
+  "description": "Obligation to service the venture-debt facility and provide treasury / lender reporting on the working-capital position.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding; process-map.md Process 10",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "contractual",
+  "source": "Stride Ventures venture-debt facility",
+  "applies_to_ids": [
+    "act-treasury",
+    "act-assemble-cost-ledger"
+  ],
+  "acceptance": "Debt serviced on schedule; required lender reporting delivered.",
+  "verified_by_ids": [
+    "cl-cash-cycle",
+    "act-assemble-cost-ledger"
+  ]
+}

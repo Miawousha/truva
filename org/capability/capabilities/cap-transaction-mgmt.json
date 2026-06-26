@@ -1,0 +1,29 @@
+{
+  "id": "cap-transaction-mgmt",
+  "name": "End-to-end transaction management",
+  "description": "Manage the full resale transaction — discovery, financing, paperwork, NOCs, registration, settlement — absorbing the operational mess (societies, tenants, lenders, sub-registrar) so the customer does not feel it.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 8, 9; truva-model-and-struggles.md #4",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "held_by_agent_ids": [
+    "team-operations",
+    "team-legal",
+    "team-finance"
+  ],
+  "activity_ids": [
+    "act-transaction-close",
+    "act-buyer-loan-coord",
+    "act-close-seller-loan",
+    "act-obtain-noc",
+    "act-execute-registration",
+    "act-reconcile-deal",
+    "act-seller-payout",
+    "act-handover"
+  ],
+  "role_ids": [
+    "role-coo"
+  ]
+}

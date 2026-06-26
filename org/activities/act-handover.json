@@ -1,0 +1,19 @@
+{
+  "id": "act-handover",
+  "name": "Hand over the home to the buyer",
+  "description": "Complete physical handover, transfer society membership and utility connections into the buyer's name, provide documentation. Step 9.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 9.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-sale-deed"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

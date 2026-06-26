@@ -1,0 +1,22 @@
+{
+  "id": "act-physical-inspection",
+  "name": "Conduct physical and structural inspection",
+  "description": "Inspect the home's condition, structure, fittings, and maintenance state; record defects and capture differentiated attributes (natural light, noise). Produces the condition report feeding renovation scope and listing. Step 3.5.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "parent_activity_id": "act-due-diligence",
+  "input_resource_ids": [
+    "res-home-inventory"
+  ],
+  "output_resource_ids": [
+    "res-condition-report"
+  ],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

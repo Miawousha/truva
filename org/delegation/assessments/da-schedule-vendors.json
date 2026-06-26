@@ -1,0 +1,33 @@
+{
+  "id": "da-schedule-vendors",
+  "name": "Vendor matching & scheduling — readiness",
+  "description": "HP-2 (D5=4, D6=2). The coordination is fault-tolerant and delegable, but vendor data and capacity sit in informal contacts and spreadsheets (D6=2). access_actuation is the wall.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run HP-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-schedule-vendors",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Matching, scheduling and WhatsApp coordination run largely unattended (HP-2 D5=4); a vendor-assignment commitment may warrant a light check.",
+  "required_tools": [
+    "WhatsApp API",
+    "vendor database",
+    "scheduler"
+  ],
+  "grounding_doc_ids": []
+}

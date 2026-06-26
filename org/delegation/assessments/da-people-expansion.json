@@ -1,0 +1,37 @@
+{
+  "id": "da-people-expansion",
+  "name": "Recruit, manage & build new markets — readiness",
+  "description": "PE-1 (D5=5, D6=1) + PE-2 (D4=2, D6=2) + PE-3 (D5=3) + PE-4 (D5=3, D6=3). The expansion prize is gated hard by data: new-city valuation/comparable records do not exist yet and sit behind messy human-only local systems (D6=1). access_actuation binds; the relationship/judgment work (society relationships, hiring decisions) presses too. Playbooks do not travel.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run PE-1, PE-2, PE-3, PE-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-people-expansion",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_nonexistent",
+  "oversight": "New-city data bootstrapping (PE-1 D5=5) and local legal/society research (PE-2 D5=4) run largely unattended but a human checks before reliance; recruiting (PE-3) and playbook generation (PE-4) draft material a human approves before adoption.",
+  "required_tools": [
+    "market-data scrapers",
+    "research agent",
+    "ATS",
+    "playbook generator"
+  ],
+  "grounding_doc_ids": [
+    "ka-process-map",
+    "ka-city-playbook"
+  ]
+}

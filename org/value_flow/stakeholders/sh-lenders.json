@@ -1,0 +1,12 @@
+{
+  "id": "sh-lenders",
+  "name": "Banks and lenders",
+  "description": "Banks financing buyers and holding seller home loans; loan timelines are outside Truva's control and can stretch the close.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.1, 8.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "partner"
+}

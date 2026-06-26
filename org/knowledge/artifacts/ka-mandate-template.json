@@ -1,0 +1,21 @@
+{
+  "id": "ka-mandate-template",
+  "name": "Exclusive-mandate contract template",
+  "description": "Templated mandate agreement populated with per-deal variables (floor price, timeline, rent terms, exclusivity). Structured template, but deal terms vary by home and resist a clean template (SA-5).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5; opportunity-list SA-5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-mandate-contract",
+  "type": "procedure",
+  "executability": "structured",
+  "governs_ids": [
+    "act-sign-mandate"
+  ],
+  "satisfies_requirement_ids": [
+    "req-seller-guarantee",
+    "req-kyc"
+  ]
+}

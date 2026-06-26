@@ -1,0 +1,15 @@
+{
+  "id": "proc-people-expansion",
+  "name": "People, Hiring, and Market Expansion",
+  "description": "Recruits and manages the team and runs the build-out of new markets. Cross-cutting Process 14.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 14",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-people-expansion"
+  ],
+  "trigger": "Continuous; intensive during expansion"
+}

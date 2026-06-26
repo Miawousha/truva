@@ -1,0 +1,12 @@
+{
+  "id": "res-sale-proceeds",
+  "name": "Sale proceeds / realized spread",
+  "description": "Full buyer payment at close; seller paid out against the guaranteed price, Truva's spread realized.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "capital"
+}

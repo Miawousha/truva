@@ -1,0 +1,13 @@
+{
+  "id": "team-buyer-experience",
+  "name": "Buyer Experience team",
+  "description": "Owns the buyer journey: lead capture, qualification, matching, follow-up, visit scheduling and hosting, negotiation, MoU. Title confirmed in research.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 6, 7; truva-research.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

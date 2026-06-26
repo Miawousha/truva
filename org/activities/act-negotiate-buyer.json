@@ -1,0 +1,19 @@
+{
+  "id": "act-negotiate-buyer",
+  "name": "Negotiate and confirm the buyer",
+  "description": "Negotiate the final sale price against the internal target and confirm the buyer's commitment; senior sign-off likely where price moves below target. The spread is squeezed from both ends. Step 7.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-valuation"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-positive-spread"
+  ]
+}

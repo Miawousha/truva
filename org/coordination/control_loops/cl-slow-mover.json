@@ -1,0 +1,23 @@
+{
+  "id": "cl-slow-mover",
+  "name": "Slow-mover watch against the six-month guarantee",
+  "description": "Watches each live home's days-on-market, visit and offer activity, and accruing rent/capital against the approaching six-month guarantee; flags homes for a repricing review before the loss compounds. The standout opportunity (#14 / WC-3 / PV-4).",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md #3; opportunity-run PV-4, WC-3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "monitored_id": "res-home-inventory",
+  "metric": "days on market versus the six-month guarantee window",
+  "corrective_activity_id": "act-reprice-slow",
+  "target": {
+    "value": 45,
+    "unit": "days"
+  },
+  "threshold": {
+    "value": 6,
+    "unit": "months"
+  },
+  "frequency": "continuous / weekly"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ka-seller-qual-rubric",
+  "name": "Seller qualification rubric",
+  "description": "The criteria for judging whether a seller is genuine, motivated, and in a target micro-market, and whether the home is transactable (tenancy, disputes, loan). Lives in acquisitions reps' heads — not written down. The codify-first case on the seller side.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.2; opportunity-run SA-1 (D6=2)",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-seller-lead",
+  "type": "reference",
+  "executability": "tacit",
+  "governs_ids": [
+    "act-source-seller-leads"
+  ],
+  "satisfies_requirement_ids": []
+}

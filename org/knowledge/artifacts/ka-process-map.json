@@ -1,0 +1,19 @@
+{
+  "id": "ka-process-map",
+  "name": "Operating-model process map",
+  "description": "The 14-process operating-model documentation — the descriptive baseline of how the business runs. Prose a human reads and interprets; the substrate for new-city playbooks.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-process-map",
+  "type": "reference",
+  "executability": "prose",
+  "governs_ids": [
+    "proc-ops-coordination",
+    "proc-people-expansion"
+  ],
+  "satisfies_requirement_ids": []
+}

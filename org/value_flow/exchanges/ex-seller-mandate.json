@@ -1,0 +1,16 @@
+{
+  "id": "ex-seller-mandate",
+  "name": "Seller grants exclusive mandate; Truva guarantees floor + token + rent",
+  "description": "Seller grants the exclusive mandate (and ultimately the home/title); Truva returns a guaranteed floor price, an upfront token, rent coverage until sale, and the six-month guarantee. Zero commission.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "team-acquisitions",
+  "receiver_stakeholder_id": "sh-seller",
+  "provided_resource_id": "res-mandate-contract",
+  "returned_resource_id": "res-token-seller",
+  "direction": "stakeholder_to_org"
+}

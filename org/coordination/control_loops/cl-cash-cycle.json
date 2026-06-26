@@ -1,0 +1,15 @@
+{
+  "id": "cl-cash-cycle",
+  "name": "Cash-conversion-cycle monitoring",
+  "description": "Tracks cash tied up across all live homes (tokens, renovation, rent, marketing) and forecasts the working-capital position against the deal pipeline. Doubling volume roughly doubles working capital tied up. WC-1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 10; opportunity-run WC-1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "monitored_id": "res-working-capital",
+  "metric": "cash tied up per live home and cash-conversion-cycle length versus financing capacity",
+  "corrective_activity_id": "act-treasury",
+  "frequency": "continuous"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "da-check-society-dues",
+  "name": "Check society standing & dues — readiness",
+  "description": "DD-4 (D5=4, D6=1). The review can largely run, but society records, receipts, and bylaws sit behind slow, idiosyncratic, often-undigitized human-only society offices — the lowest data-readiness on the board. access_actuation is the hard wall.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run DD-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-check-society-dues",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Extraction and summarization run unattended; flagged NOC conditions feed a human but do not gate the task (DD-4 D5=4).",
+  "required_tools": [
+    "society liaison",
+    "OCR/document extraction"
+  ],
+  "grounding_doc_ids": [
+    "ka-title-verification"
+  ]
+}

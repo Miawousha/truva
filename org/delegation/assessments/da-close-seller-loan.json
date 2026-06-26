@@ -1,0 +1,30 @@
+{
+  "id": "da-close-seller-loan",
+  "name": "Close seller loan & release docs — readiness",
+  "description": "TC-2 (D5=5, D6=2). The chase/track is fully delegable, but payoff and document-release status sit with the lender behind human-only turnaround (D6=2). access_actuation is the wall.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-close-seller-loan",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Tracking payoff and document release and chasing each step is monitoring that can run end to end (TC-2 D5=5); the payoff itself is a finance action.",
+  "required_tools": [
+    "lender liaison",
+    "payment tracker"
+  ],
+  "grounding_doc_ids": []
+}

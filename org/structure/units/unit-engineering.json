@@ -1,0 +1,16 @@
+{
+  "id": "unit-engineering",
+  "name": "Engineering / Data / ML",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-engineering",
+  "role_ids": [
+    "role-engineering-lead",
+    "role-cto"
+  ],
+  "coordination_mechanism": "mutual_adjustment"
+}

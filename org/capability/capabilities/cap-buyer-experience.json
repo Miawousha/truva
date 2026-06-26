@@ -1,0 +1,29 @@
+{
+  "id": "cap-buyer-experience",
+  "name": "Buyer acquisition and conversion",
+  "description": "Capture, qualify, match, follow up, and convert buyers across a WhatsApp-heavy, high-volume funnel, hosting visits and closing to MoU.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 5, 6, 7",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "held_by_agent_ids": [
+    "team-buyer-experience",
+    "team-marketing"
+  ],
+  "activity_ids": [
+    "act-capture-buyer-leads",
+    "act-qualify-buyer",
+    "act-match-followup",
+    "act-schedule-visit",
+    "act-host-visit",
+    "act-negotiate-buyer",
+    "act-sign-mou",
+    "act-generate-demand",
+    "act-build-listing"
+  ],
+  "role_ids": [
+    "role-buyer-experience-lead"
+  ]
+}

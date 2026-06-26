@@ -1,0 +1,34 @@
+{
+  "id": "da-run-valuation",
+  "name": "Run unit-level TruIQ valuation — readiness",
+  "description": "2.1. The valuation itself runs (executable engine, high access), but it drives a guaranteed floor whose blast radius is the spread on a real deal; verifiability is only medium because resale comps are thin and messy. The estimator stays ML and is not an agent-automation target.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 2.1; opportunity-list TruIQ flag",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-run-valuation",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "high",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "high",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "consequence",
+  "secondary_constraints": [
+    "verifiability"
+  ],
+  "oversight": "TruIQ is the proprietary ML core — partner around it, do not own/replace it; data team monitors output quality.",
+  "required_tools": [
+    "TruIQ API",
+    "TruIQ dataset access"
+  ],
+  "grounding_doc_ids": [
+    "ka-truiq-engine",
+    "ka-truiq-dataset"
+  ]
+}

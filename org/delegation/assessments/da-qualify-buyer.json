@@ -1,0 +1,31 @@
+{
+  "id": "da-qualify-buyer",
+  "name": "Qualify the buyer — readiness",
+  "description": "BM-2 (top Tier-1: D1=5, D4=4, D5=4, D6=4). The cleanest agent fit on the board — WhatsApp is live, questions are standard, errors cheap. The light cap is that it is buyer-facing (relational_stake medium); the qualification rubric is still tacit so codifying it would tighten consistency.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run BM-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-qualify-buyer",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "high",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "relational_stake",
+  "secondary_constraints": [],
+  "oversight": "Conversational qualification runs unattended to produce a profile (BM-2 D5=4); no external commitment, so review is light. A human reconfirms before effort is spent.",
+  "required_tools": [
+    "WhatsApp API",
+    "conversational agent"
+  ],
+  "grounding_doc_ids": [
+    "ka-buyer-qual-rubric"
+  ]
+}

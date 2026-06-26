@@ -1,0 +1,18 @@
+{
+  "id": "ka-city-playbook",
+  "name": "New-market operating playbook",
+  "description": "Localized operating playbooks for Processes 1-13 in a new city, generated from the Mumbai baseline plus local research. Prose; the local research it must combine with does not yet exist (PE-4 / D6=3). Playbooks do not travel.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 14; opportunity-run PE-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-process-map",
+  "type": "procedure",
+  "executability": "prose",
+  "governs_ids": [
+    "act-people-expansion"
+  ],
+  "satisfies_requirement_ids": []
+}

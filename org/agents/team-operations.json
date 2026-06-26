@@ -1,0 +1,13 @@
+{
+  "id": "team-operations",
+  "name": "Operations team",
+  "description": "Coordinates each live home as a non-standard project across due diligence, renovation, listing, sale, close; physical inspection, society/NOC/utility liaison, registration logistics. Accountable via the COO role.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3.5, 4, 8, 9, 13",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

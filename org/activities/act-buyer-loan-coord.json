@@ -1,0 +1,20 @@
+{
+  "id": "act-buyer-loan-coord",
+  "name": "Arrange the buyer's home loan",
+  "description": "Where the buyer is financing, coordinate the loan application among bank, buyer, and seller and track to sanction and disbursement. Loan timelines are outside Truva's control. Step 8.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-finance",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-buyer-lead"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

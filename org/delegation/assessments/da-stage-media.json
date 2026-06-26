@@ -1,0 +1,29 @@
+{
+  "id": "da-stage-media",
+  "name": "Staging & listing media — readiness",
+  "description": "HP-4 (D1=1, D4=5, D5=3, D6=4). Media enhancement is subjective and fault-tolerant; physical staging itself is real-world (D1=1). For the media-generation half, the only real cap is approval before public-facing publish — low blast radius but it is the brand's storefront. Capability/core-fit (D1=1 for physical staging) is the unmodeled constraint — see friction log.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run HP-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-stage-media",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "consequence",
+  "secondary_constraints": [],
+  "oversight": "Generates/enhances media; a human approves before it is published on a listing (HP-4 D5=3).",
+  "required_tools": [
+    "image/video generation",
+    "virtual staging"
+  ],
+  "grounding_doc_ids": []
+}

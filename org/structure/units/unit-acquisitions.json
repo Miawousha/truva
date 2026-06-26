@@ -1,0 +1,16 @@
+{
+  "id": "unit-acquisitions",
+  "name": "Acquisitions",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-acquisitions",
+  "role_ids": [
+    "role-acquisitions-head",
+    "role-channel-partner-manager"
+  ],
+  "coordination_mechanism": "direct_supervision"
+}

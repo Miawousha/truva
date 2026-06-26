@@ -1,0 +1,12 @@
+{
+  "id": "unit-marketing",
+  "name": "Marketing",
+  "metadata": {},
+  "provenance": {
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-marketing",
+  "role_ids": [],
+  "coordination_mechanism": "standardization_of_output"
+}

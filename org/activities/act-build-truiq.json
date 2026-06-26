@@ -1,0 +1,21 @@
+{
+  "id": "act-build-truiq",
+  "name": "Build and maintain TruIQ and the product stack",
+  "description": "Develop and maintain the TruIQ engine and the truva.in product. Small, young, specialist engineering team led via the CTO role. Process 12.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "responsible_agent_id": "team-engineering",
+  "input_resource_ids": [
+    "res-truiq-dataset"
+  ],
+  "output_resource_ids": [
+    "res-truiq"
+  ],
+  "goal_ids": [
+    "goal-truiq-moat"
+  ]
+}

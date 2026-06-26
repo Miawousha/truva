@@ -1,0 +1,12 @@
+{
+  "id": "res-title-opinion",
+  "name": "Title opinion",
+  "description": "Verdict on whether title is clear, conditional, or rejected, from tracing the ownership chain and checking encumbrances/liens/litigation.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

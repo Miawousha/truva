@@ -1,0 +1,32 @@
+{
+  "id": "da-verify-seller-loan",
+  "name": "Verify outstanding seller loan — readiness",
+  "description": "DD-5 (D5=3, D6=3). Statements must be obtained from seller and lender document-by-document; available but scattered. access_actuation is the binding constraint.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run DD-5",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-verify-seller-loan",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Agent reads loan statements and drafts a closure/document-release plan; a human approves the plan before executing against a lender (DD-5 D5=3).",
+  "required_tools": [
+    "document extraction",
+    "lender liaison"
+  ],
+  "grounding_doc_ids": [
+    "ka-title-verification"
+  ]
+}

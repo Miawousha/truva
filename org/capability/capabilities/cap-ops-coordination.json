@@ -1,0 +1,20 @@
+{
+  "id": "cap-ops-coordination",
+  "name": "Live-deal operations coordination",
+  "description": "Coordinate dozens of non-standard live homes in parallel across all stages, manage handoffs, and hold the schedule against the six-month guarantee. The hardest part of the model.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13; truva-model-and-struggles.md #4",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "held_by_agent_ids": [
+    "team-operations"
+  ],
+  "activity_ids": [
+    "act-ops-coordination"
+  ],
+  "role_ids": [
+    "role-coo"
+  ]
+}

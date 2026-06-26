@@ -1,0 +1,15 @@
+{
+  "id": "team-marketing",
+  "name": "Marketing team",
+  "description": "Generates seller and buyer demand: lead sourcing funnel, listing build, demand generation across digital channels and partners.",
+  "metadata": {
+    "note": "Existence/name inferred, not directly attested."
+  },
+  "provenance": {
+    "source": "process-map.md Process 1.1, 5",
+    "confidence": "medium",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

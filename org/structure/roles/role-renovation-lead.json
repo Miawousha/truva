@@ -1,0 +1,17 @@
+{
+  "id": "role-renovation-lead",
+  "name": "Renovation lead",
+  "metadata": {
+    "status": "unfilled - functional role, not a confirmed title"
+  },
+  "provenance": {
+    "source": "process-map.md Process 4 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Scope renovation and set budget against the spread",
+    "Engage, schedule and supervise vendors; sign off completion"
+  ]
+}

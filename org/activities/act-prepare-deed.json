@@ -1,0 +1,24 @@
+{
+  "id": "act-prepare-deed",
+  "name": "Prepare sale deed and transaction paperwork",
+  "description": "Prepare the sale deed and full document set, compute stamp duty and registration fees, and get both parties' review and approval. Errors cause registration rejection. Step 8.4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-mou",
+    "res-title-docs",
+    "res-society-noc"
+  ],
+  "output_resource_ids": [
+    "res-sale-deed"
+  ],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

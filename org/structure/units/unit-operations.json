@@ -1,0 +1,17 @@
+{
+  "id": "unit-operations",
+  "name": "Operations",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-operations",
+  "role_ids": [
+    "role-coo",
+    "role-renovation-lead",
+    "role-field-inspector"
+  ],
+  "coordination_mechanism": "mutual_adjustment"
+}

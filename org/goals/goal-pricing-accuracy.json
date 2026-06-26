@@ -1,0 +1,12 @@
+{
+  "id": "goal-pricing-accuracy",
+  "name": "Keep TruIQ pricing accurate deal after deal",
+  "description": "The valuation engine has to be right repeatedly or the spread turns negative; one mispriced micro-market quietly bleeds margin.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md #2; process-map.md Process 2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "measure": "Guaranteed/modeled price versus final sale price, trended per micro-market"
+}

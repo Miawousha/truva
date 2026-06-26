@@ -1,0 +1,12 @@
+{
+  "id": "sh-orios",
+  "name": "Orios Venture Partners",
+  "description": "Co-investor from Series A onward (Series A, extension).",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "investor"
+}

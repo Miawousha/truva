@@ -1,0 +1,21 @@
+{
+  "id": "act-host-visit",
+  "name": "Host the property visit",
+  "description": "Walk the buyer through the home, present renovation, data-backed pricing, and the buyer quality assurance, answer questions. Step 7.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-renovated-home",
+    "res-listing"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale",
+    "goal-trust-quality"
+  ]
+}

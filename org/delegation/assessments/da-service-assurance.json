@@ -1,0 +1,35 @@
+{
+  "id": "da-service-assurance",
+  "name": "Service one-year buyer assurance — readiness",
+  "description": "PS-2 (D5=4) + PS-3 (D5=5, D6=2). Triage/routing and pattern analysis are highly delegable, but the assurance claim log is tacit/uncaptured — the structured dataset to analyze does not exist yet (D6=2). access_actuation binds: codify the claim log to unlock PS-3.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run PS-2, PS-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-service-assurance",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Receives, triages, and routes claims largely unattended (PS-2 D5=4); routing a genuine claim to a vendor may warrant a light check. Pattern analysis (PS-3) runs end to end.",
+  "required_tools": [
+    "support channel",
+    "claim log",
+    "vendor routing"
+  ],
+  "grounding_doc_ids": [
+    "ka-assurance-log"
+  ]
+}

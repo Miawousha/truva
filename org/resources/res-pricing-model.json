@@ -1,0 +1,14 @@
+{
+  "id": "res-pricing-model",
+  "name": "Internal pricing/spread model",
+  "description": "Internal model/spreadsheet converting TruIQ valuation plus renovation, rent, token, and marketing costs into floor/target prices and implied spread.",
+  "metadata": {
+    "note": "spreadsheet assumed"
+  },
+  "provenance": {
+    "source": "process-map.md 2.2 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

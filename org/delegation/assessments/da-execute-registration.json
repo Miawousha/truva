@@ -1,0 +1,36 @@
+{
+  "id": "da-execute-registration",
+  "name": "Execute registration at sub-registrar — readiness",
+  "description": "TC-6 (D5=5 for the coordination half, D6=2). The booking/logistics agent is fully delegable, but the sub-registrar is a human-only government system and execution needs both parties physically present and the deed signed (delegable_authority low, reversibility low). access_actuation binds on the action itself.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-6",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-execute-registration",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "delegable_authority",
+    "reversibility"
+  ],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Booking the appointment and coordinating attendance/fees/logistics can run end to end (TC-6 D5=5); the in-person execution at the registrar is human, with parties present.",
+  "required_tools": [
+    "sub-registrar portal",
+    "calendar",
+    "payments"
+  ],
+  "grounding_doc_ids": [
+    "ka-deed-stampduty"
+  ]
+}

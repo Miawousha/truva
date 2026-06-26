@@ -1,0 +1,19 @@
+{
+  "id": "ex-venture-debt",
+  "name": "Stride provides venture debt",
+  "description": "Stride Ventures provided $1.7M (Rs ~14 crore) of venture debt in the Jan 2026 round to finance the working-capital cycle, serviced via debt repayments.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Funding; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "truva-org",
+  "receiver_stakeholder_id": "sh-stride",
+  "provided_resource_id": "res-working-capital",
+  "direction": "stakeholder_to_org",
+  "amount": {
+    "value": 1.7,
+    "unit": "USD million"
+  }
+}

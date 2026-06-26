@@ -1,0 +1,18 @@
+{
+  "id": "ka-truiq-dataset",
+  "name": "TruIQ valuation dataset",
+  "description": "The structured corpus of 50,000+ verified transactions / 1,000+ datapoints per unit that the engine reads. Structured and in-system (TP-3 / D6=4), but new-city coverage does not exist yet.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-truiq-dataset",
+  "type": "reference",
+  "executability": "structured",
+  "governs_ids": [
+    "act-truiq-pipeline"
+  ],
+  "satisfies_requirement_ids": []
+}

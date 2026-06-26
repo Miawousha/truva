@@ -1,0 +1,12 @@
+{
+  "id": "res-home-inventory",
+  "name": "Live home (resale unit under mandate)",
+  "description": "A residential resale unit under exclusive mandate: the core thing moved from seller to buyer. Carries price, time and cash exposure while live.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "material"
+}

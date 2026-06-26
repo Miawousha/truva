@@ -1,0 +1,17 @@
+{
+  "id": "role-acquisitions-head",
+  "name": "Acquisitions Head",
+  "metadata": {
+    "status": "unfilled - title confirmed in research, no named census person matches"
+  },
+  "provenance": {
+    "source": "truva-research.md (public title); process-map.md 1.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Lead seller-mandate origination",
+    "Own seller qualification and mandate negotiation"
+  ]
+}

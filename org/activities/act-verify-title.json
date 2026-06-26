@@ -1,0 +1,22 @@
+{
+  "id": "act-verify-title",
+  "name": "Verify clear and marketable title",
+  "description": "Trace the ownership chain, check encumbrances, liens, and litigation, confirm marketable title; often with an external lawyer for a title opinion. Title defects can kill a deal after the token is paid. Step 3.2.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-due-diligence",
+  "input_resource_ids": [
+    "res-title-docs"
+  ],
+  "output_resource_ids": [
+    "res-title-opinion"
+  ],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

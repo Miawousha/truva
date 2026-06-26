@@ -1,0 +1,35 @@
+{
+  "id": "da-execute-renovation",
+  "name": "Execute & supervise renovation — readiness",
+  "description": "HP-3 (D5=5, D6=2). The trackable/alerting half is fully delegable but the actual renovation is physical-world (vendor execution); site updates arrive as unstructured WhatsApp threads (D6=2). Assessment is for the tracking/supervision the org actually delegates; access_actuation binds.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run HP-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-execute-renovation",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "medium",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Progress tracking and overrun alerts run end to end (HP-3 D5=5); the physical work and quality sign-off stay human/vendor.",
+  "required_tools": [
+    "WhatsApp ingestion",
+    "budget tracker",
+    "alerting"
+  ],
+  "grounding_doc_ids": [
+    "ka-condition-report"
+  ]
+}

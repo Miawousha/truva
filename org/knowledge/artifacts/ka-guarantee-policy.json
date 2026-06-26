@@ -1,0 +1,22 @@
+{
+  "id": "ka-guarantee-policy",
+  "name": "Standard guarantee package (offer policy)",
+  "description": "The rule Truva sets itself for its customer offer: guaranteed floor, six-month sale guarantee, upfront token, rent coverage, zero commission, one-year buyer assurance. A policy in prose.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-guarantee-package",
+  "type": "policy",
+  "executability": "prose",
+  "governs_ids": [
+    "act-pitch-mandate",
+    "act-sign-mandate"
+  ],
+  "satisfies_requirement_ids": [
+    "req-seller-guarantee",
+    "req-buyer-assurance"
+  ]
+}

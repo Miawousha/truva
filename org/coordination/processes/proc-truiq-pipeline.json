@@ -1,0 +1,16 @@
+{
+  "id": "proc-truiq-pipeline",
+  "name": "TruIQ Data Pipeline and Engineering",
+  "description": "Continuously ingests and structures valuation data and maintains the engine and product. Cross-cutting Process 12.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 12",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-truiq-pipeline",
+    "act-build-truiq"
+  ],
+  "trigger": "Continuous data ingestion"
+}

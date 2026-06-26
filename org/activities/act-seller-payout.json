@@ -1,0 +1,23 @@
+{
+  "id": "act-seller-payout",
+  "name": "Settle funds and pay the seller",
+  "description": "Settle full payment and disburse the seller payout against the guaranteed floor, realizing Truva's spread. The irreversible money-moving half of close. Step 8.6 (payout half).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "responsible_agent_id": "team-finance",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-sale-proceeds"
+  ],
+  "output_resource_ids": [
+    "res-cost-ledger"
+  ],
+  "goal_ids": [
+    "goal-positive-spread",
+    "goal-gmv"
+  ]
+}

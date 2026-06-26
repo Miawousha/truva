@@ -1,0 +1,19 @@
+{
+  "id": "act-people-expansion",
+  "name": "Recruit, manage people, and build new markets",
+  "description": "Recruit and manage the ~32-53 person team and run the build-out of Delhi NCR and Bengaluru, where local data, society relationships, supply chain, legal quirks, and buyer behavior are rebuilt. Process 14.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 14",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-hr",
+  "input_resource_ids": [
+    "res-process-map"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-multi-city"
+  ]
+}

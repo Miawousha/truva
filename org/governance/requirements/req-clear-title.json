@@ -1,0 +1,21 @@
+{
+  "id": "req-clear-title",
+  "name": "Marketable, clear title before transfer",
+  "description": "Title must be traced clear and marketable — no undisclosed encumbrances, liens, or litigation — before a resale can lawfully and safely transfer. Title defects can kill a deal after the token is paid.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "statutory",
+  "source": "Indian property law / conveyancing",
+  "applies_to_ids": [
+    "act-verify-title",
+    "act-collect-title-docs"
+  ],
+  "acceptance": "A clear (or conditioned-and-cleared) title opinion exists for the property.",
+  "verified_by_ids": [
+    "act-verify-title"
+  ]
+}

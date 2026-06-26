@@ -1,0 +1,20 @@
+{
+  "id": "act-schedule-visit",
+  "name": "Schedule and coordinate the visit",
+  "description": "Book a viewing slot and coordinate access among buyer, staged home, and host. Step 7.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-buyer-lead",
+    "res-renovated-home"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

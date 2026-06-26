@@ -1,0 +1,20 @@
+{
+  "id": "act-verify-seller-loan",
+  "name": "Verify outstanding seller home loan",
+  "description": "Establish whether the seller has an existing home loan against the property and what is needed to close it and release lender-held original documents. Step 3.4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-due-diligence",
+  "input_resource_ids": [
+    "res-title-docs"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

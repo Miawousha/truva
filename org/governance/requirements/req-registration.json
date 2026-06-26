@@ -1,0 +1,24 @@
+{
+  "id": "req-registration",
+  "name": "Sale-deed registration with stamp duty and fees",
+  "description": "The sale deed must be executed and registered at the sub-registrar with correct stamp duty and registration fees to transfer legal title.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.4, 8.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "statutory",
+  "source": "Registration Act / state stamp-duty rules",
+  "applies_to_ids": [
+    "act-prepare-deed",
+    "act-execute-registration",
+    "act-registration-readiness",
+    "res-sale-deed"
+  ],
+  "acceptance": "Sale deed registered at the sub-registrar; legal title transferred to the buyer.",
+  "verified_by_ids": [
+    "act-registration-readiness",
+    "act-execute-registration"
+  ]
+}

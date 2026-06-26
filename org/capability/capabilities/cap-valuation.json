@@ -1,0 +1,28 @@
+{
+  "id": "cap-valuation",
+  "name": "Data-driven resale valuation (TruIQ)",
+  "description": "Price each resale unit using a proprietary engine on 50,000+ verified transactions and 1,000+ data points per unit. The hard-to-copy moat in a market with poor price transparency; claims 7-10x faster sales.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md TruIQ; process-map.md Process 2, 12",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "held_by_agent_ids": [
+    "team-pricing",
+    "team-engineering"
+  ],
+  "activity_ids": [
+    "act-run-valuation",
+    "act-set-floor-target",
+    "act-indicative-floor",
+    "act-reprice-slow",
+    "act-build-truiq",
+    "act-truiq-pipeline"
+  ],
+  "role_ids": [
+    "role-pricing-analyst",
+    "role-engineering-lead",
+    "role-cto"
+  ]
+}

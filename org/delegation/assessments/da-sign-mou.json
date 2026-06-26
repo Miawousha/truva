@@ -1,0 +1,35 @@
+{
+  "id": "da-sign-mou",
+  "name": "Sign MoU & collect buyer token — readiness",
+  "description": "VO-5 (D4=1, D5=2). A binding MoU plus KYC and token: the document is grounded by an executable-ish structured template (access high), but binding the firm and handling money is not delegable to a non-human and the commitment is hard to reverse. Agent assembles; human signs and takes the token.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run VO-5",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-sign-mou",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "high",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "reversibility",
+    "consequence"
+  ],
+  "oversight": "Drafts the MoU and records a buyer token (VO-5 D4=1, D5=2); document review and a money-handling checkpoint gate the flow.",
+  "required_tools": [
+    "MoU assembly",
+    "KYC validation",
+    "banking/payments"
+  ],
+  "grounding_doc_ids": [
+    "ka-mou-template"
+  ]
+}

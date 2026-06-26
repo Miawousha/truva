@@ -1,0 +1,15 @@
+{
+  "id": "cl-handoff",
+  "name": "Handoff and bottleneck escalation",
+  "description": "Watches handoffs between functions, detects stalls against the six-month guarantee, and escalates with context. OC-2. Data is scattered across WhatsApp/spreadsheets (D6=2).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13; opportunity-run OC-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "monitored_id": "act-ops-coordination",
+  "metric": "stalled handoffs between functions versus the six-month guarantee schedule",
+  "corrective_activity_id": "act-ops-coordination",
+  "frequency": "continuous"
+}

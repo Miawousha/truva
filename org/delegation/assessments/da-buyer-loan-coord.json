@@ -1,0 +1,33 @@
+{
+  "id": "da-buyer-loan-coord",
+  "name": "Arrange buyer's home loan — readiness",
+  "description": "TC-1 (D5=4, D6=2, D4=2; D5-confidence low — loan-stage approvals may force more checkpoints). Loan docs and bank status sit across buyer/bank/seller in human-only systems with no shared feed. access_actuation binds; sensitive financial form-filling stays with the customer.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-buyer-loan-coord",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "medium",
+    "access_actuation": "low",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Coordinating/collecting/tracking a loan can run largely unattended (TC-1 D5=4); document checks may need occasional human confirmation.",
+  "required_tools": [
+    "document collection",
+    "lender liaison",
+    "status tracker"
+  ],
+  "grounding_doc_ids": []
+}

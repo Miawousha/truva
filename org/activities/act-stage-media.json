@@ -1,0 +1,21 @@
+{
+  "id": "act-stage-media",
+  "name": "Stage the home and produce listing media",
+  "description": "Stage the home and commission professional photography, video, and a 3D tour. Step 4.4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-renovated-home"
+  ],
+  "output_resource_ids": [
+    "res-listing-media"
+  ],
+  "goal_ids": [
+    "goal-trust-quality"
+  ]
+}

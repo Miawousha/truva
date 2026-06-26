@@ -1,0 +1,36 @@
+{
+  "id": "da-treasury",
+  "name": "Working capital & treasury — readiness",
+  "description": "WC-1 (D5=5, D6=2) + WC-3 (D5=5, D6=2). The monitoring/forecasting/alerting half is fully delegable but per-home token/renovation/rent/marketing cash is spread across finance and ops with no consolidated feed (D6=2). access_actuation binds; AAI monitors the cycle but does not fix the balance-sheet problem (delegable_authority).",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run WC-1, WC-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-treasury",
+  "autonomy": "act_with_approval",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "medium",
+    "delegable_authority": "low",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "delegable_authority",
+    "consequence"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Tracking cash tied up and forecasting is monitoring that can run end to end (WC-1 D5=5); slow-mover capital-drain alerting (WC-3 D5=5) likewise. Funding decisions and debt servicing stay human.",
+  "required_tools": [
+    "finance system feed",
+    "forecasting",
+    "alerting"
+  ],
+  "grounding_doc_ids": [
+    "ka-cost-ledger"
+  ]
+}

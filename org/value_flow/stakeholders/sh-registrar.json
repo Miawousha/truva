@@ -1,0 +1,12 @@
+{
+  "id": "sh-registrar",
+  "name": "Sub-registrar / state registration authority",
+  "description": "Government authority registering the sale deed and requiring stamp duty, fees, and the society NOC for resale registration.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "regulator"
+}

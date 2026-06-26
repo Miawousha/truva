@@ -1,0 +1,15 @@
+{
+  "id": "role-coo",
+  "name": "Chief Operating Officer",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Founders; process-map.md Process 13",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Own the operational machine across all live deals",
+    "Accountable for operations coordination and deal tracking"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "unit-legal",
+  "name": "Legal & Verification",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3, 8",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "agent_id": "team-legal",
+  "role_ids": [
+    "role-title-verifier"
+  ],
+  "coordination_mechanism": "standardization_of_skills"
+}

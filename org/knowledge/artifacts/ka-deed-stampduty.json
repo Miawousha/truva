@@ -1,0 +1,21 @@
+{
+  "id": "ka-deed-stampduty",
+  "name": "Sale-deed and stamp-duty computation procedure",
+  "description": "Procedure for drafting the sale deed and computing stamp duty and registration fees; stamp-duty rules are public (TC-4 / D6=3). Needs certification-grade accuracy (D4=1).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.4; opportunity-run TC-4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-sale-deed",
+  "type": "procedure",
+  "executability": "structured",
+  "governs_ids": [
+    "act-prepare-deed",
+    "act-registration-readiness"
+  ],
+  "satisfies_requirement_ids": [
+    "req-registration"
+  ]
+}

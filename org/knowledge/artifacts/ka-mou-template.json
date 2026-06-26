@@ -1,0 +1,20 @@
+{
+  "id": "ka-mou-template",
+  "name": "Buyer MoU template",
+  "description": "Templated Memorandum of Understanding populated from agreed terms and buyer KYC; records the non-refundable buyer token. Structured (VO-5 / D6=4).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 7.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-mou",
+  "type": "procedure",
+  "executability": "structured",
+  "governs_ids": [
+    "act-sign-mou"
+  ],
+  "satisfies_requirement_ids": [
+    "req-kyc"
+  ]
+}

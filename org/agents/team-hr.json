@@ -1,0 +1,15 @@
+{
+  "id": "team-hr",
+  "name": "People and recruiting function",
+  "description": "Recruits and manages the ~32-53 person team and supports multi-city expansion.",
+  "metadata": {
+    "note": "Existence/name inferred, not directly attested."
+  },
+  "provenance": {
+    "source": "process-map.md Process 14",
+    "confidence": "low",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

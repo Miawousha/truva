@@ -1,0 +1,15 @@
+{
+  "id": "role-engineering-lead",
+  "name": "Engineering Lead",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md R&D and engineering",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Build and maintain the engineering backbone and TruIQ",
+    "Lead the engineering/data/ML team"
+  ]
+}

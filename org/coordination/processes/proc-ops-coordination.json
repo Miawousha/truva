@@ -1,0 +1,15 @@
+{
+  "id": "proc-ops-coordination",
+  "name": "Operations Coordination and Deal Tracking",
+  "description": "Coordinates each live home as a non-standard project across all stages. Cross-cutting Process 13.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-ops-coordination"
+  ],
+  "trigger": "Continuous per live home"
+}

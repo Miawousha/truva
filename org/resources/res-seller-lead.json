@@ -1,0 +1,12 @@
+{
+  "id": "res-seller-lead",
+  "name": "Seller lead",
+  "description": "A homeowner considering a sale, with basic property and contact detail, sourced via marketing, the sell funnel, referrals, and channel partners.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

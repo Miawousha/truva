@@ -1,0 +1,15 @@
+{
+  "id": "role-head-strategy-capital",
+  "name": "Head of Strategy & Capital",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Founders; process-map.md Process 10",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Fundraising and investor relations",
+    "Working-capital, treasury, and venture-debt management"
+  ]
+}

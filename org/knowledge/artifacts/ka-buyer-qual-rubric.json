@@ -1,0 +1,18 @@
+{
+  "id": "ka-buyer-qual-rubric",
+  "name": "Buyer qualification rubric",
+  "description": "The criteria for judging a buyer's budget, financing intent, seriousness, and timeline. Standard questions exist but the qualification judgment is tacit; buyer state lives in unstructured WhatsApp threads (BM-1/BM-2).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 6.2; opportunity-run BM-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-buyer-lead",
+  "type": "reference",
+  "executability": "tacit",
+  "governs_ids": [
+    "act-qualify-buyer"
+  ],
+  "satisfies_requirement_ids": []
+}

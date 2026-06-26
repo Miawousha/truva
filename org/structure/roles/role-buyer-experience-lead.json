@@ -1,0 +1,16 @@
+{
+  "id": "role-buyer-experience-lead",
+  "name": "Buyer Experience Lead",
+  "metadata": {
+    "status": "unfilled - function confirmed in research, no named census person matches"
+  },
+  "provenance": {
+    "source": "truva-research.md (public title); process-map.md Process 6, 7",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Own the buyer journey from lead capture to MoU"
+  ]
+}

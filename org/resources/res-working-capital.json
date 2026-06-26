@@ -1,0 +1,15 @@
+{
+  "id": "res-working-capital",
+  "name": "Working capital (equity + venture debt)",
+  "description": "Cash deployed per live home: seller token, renovation/staging spend, monthly rent paid to seller, marketing. Financed by ~$18M equity and a $1.7M (Rs ~14 crore) Stride Ventures venture-debt facility.",
+  "metadata": {
+    "equity_raised": "~$18M total",
+    "venture_debt": "$1.7M / Rs ~14 crore (Stride Ventures)"
+  },
+  "provenance": {
+    "source": "truva-research.md Funding; truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "capital"
+}

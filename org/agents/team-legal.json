@@ -1,0 +1,13 @@
+{
+  "id": "team-legal",
+  "name": "Legal and verification team",
+  "description": "Legal and title due diligence done in-house as part of the full-stack offer: document collection, title verification, society standing, loan verification; later sale-deed and registration paperwork.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3, 8",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

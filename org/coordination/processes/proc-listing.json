@@ -1,0 +1,16 @@
+{
+  "id": "proc-listing",
+  "name": "Listing and Marketing",
+  "description": "Publishes the home and generates buyer demand. Process 5.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-build-listing",
+    "act-generate-demand"
+  ],
+  "trigger": "Sale-ready home with media"
+}

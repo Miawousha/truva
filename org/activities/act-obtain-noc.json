@@ -1,0 +1,20 @@
+{
+  "id": "act-obtain-noc",
+  "name": "Obtain society transfer NOC and clear dues",
+  "description": "Clear outstanding maintenance dues and obtain the society's transfer NOC, which the sub-registrar generally requires for resale registration. Step 8.3.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [],
+  "output_resource_ids": [
+    "res-society-noc"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

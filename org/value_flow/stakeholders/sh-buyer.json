@@ -1,0 +1,12 @@
+{
+  "id": "sh-buyer",
+  "name": "Home buyer",
+  "description": "Buyer of a renovated, legally-clean home with one-year quality assurance. Pays the sale price plus a non-refundable token at MoU. Customer contact runs heavily through WhatsApp.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise; truva-research.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "customer"
+}

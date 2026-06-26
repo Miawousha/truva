@@ -1,0 +1,15 @@
+{
+  "id": "proc-channel",
+  "name": "Channel-Partner and Broker Management",
+  "description": "Recruits and coordinates the broker/channel-partner network. Cross-cutting Process 11.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 11",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "activity_ids": [
+    "act-channel-partner-mgmt"
+  ],
+  "trigger": "Continuous"
+}

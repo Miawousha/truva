@@ -1,0 +1,12 @@
+{
+  "id": "res-rent-coverage",
+  "name": "Seller rent-coverage payments",
+  "description": "Monthly market rent paid to the seller until the home sells, under the guarantee.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "capital"
+}

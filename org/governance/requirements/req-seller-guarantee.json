@@ -1,0 +1,24 @@
+{
+  "id": "req-seller-guarantee",
+  "name": "Seller guarantee: floor price, six-month sale, rent coverage",
+  "description": "Truva contractually commits to a guaranteed floor price, a sale within six months, rent coverage until sale, and zero commission. The core seller-side obligation the whole model rests on.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md The promise; process-map.md 1.5",
+    "confidence": "high",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "contractual",
+  "source": "Exclusive mandate agreement",
+  "applies_to_ids": [
+    "act-sign-mandate",
+    "act-reprice-slow",
+    "act-close-seller-relationship",
+    "res-mandate-contract"
+  ],
+  "acceptance": "Home sold within six months at or above the guaranteed floor, with rent covered throughout.",
+  "verified_by_ids": [
+    "cl-slow-mover",
+    "act-reconcile-deal"
+  ]
+}

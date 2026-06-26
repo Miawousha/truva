@@ -1,0 +1,17 @@
+{
+  "id": "goal-six-month-guarantee",
+  "name": "Sell every mandated home within the six-month guarantee",
+  "description": "Honor the seller guarantee of a sale within six months; homes drifting toward this window accrue rent and capital and threaten the spread.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md; truva-research.md",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "target": {
+    "metric": "time to sale per home",
+    "value": 6,
+    "unit": "months",
+    "direction": "at_most"
+  }
+}

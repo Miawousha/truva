@@ -1,0 +1,25 @@
+{
+  "id": "cap-legal-verification",
+  "name": "In-house legal and title verification",
+  "description": "Verify clear, marketable title and clean society/loan standing in-house as part of the full-stack offer — the trust the buyer is paying for. Legal quirks differ by micro-market and city.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 3, 8",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "held_by_agent_ids": [
+    "team-legal"
+  ],
+  "activity_ids": [
+    "act-collect-title-docs",
+    "act-verify-title",
+    "act-check-society-dues",
+    "act-verify-seller-loan",
+    "act-prepare-deed",
+    "act-registration-readiness"
+  ],
+  "role_ids": [
+    "role-title-verifier"
+  ]
+}

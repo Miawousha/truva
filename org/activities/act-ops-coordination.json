@@ -1,0 +1,22 @@
+{
+  "id": "act-ops-coordination",
+  "name": "Coordinate live homes and track deals",
+  "description": "Coordinate each live home as a non-standard project across all stages, tracking status, managing handoffs, and watching the schedule against the six-month guarantee. Resists standardization. Process 13.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "input_resource_ids": [
+    "res-deal-tracker"
+  ],
+  "output_resource_ids": [
+    "res-deal-tracker"
+  ],
+  "goal_ids": [
+    "goal-six-month-guarantee",
+    "goal-fast-sale"
+  ]
+}

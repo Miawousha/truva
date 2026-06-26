@@ -1,0 +1,12 @@
+{
+  "id": "res-condition-report",
+  "name": "Condition report & defect list",
+  "description": "Output of physical inspection: condition, structure, fittings, defects, plus natural-light and noise attribute scores used in listing and renovation scoping.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "information"
+}

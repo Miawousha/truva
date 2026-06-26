@@ -1,0 +1,33 @@
+{
+  "id": "da-physical-inspection",
+  "name": "Physical inspection — readiness",
+  "description": "DD-6 (D1=2) + DD-7 (D1=1, the lowest core-fit on the board). The CORE task is physical-world / messy-multimodal: someone must be on-site capturing photos and the structural read is multimodal. access_actuation (legible context + the physical capture surface) binds; note the capability/core-fit constraint (D1=1) the facet deliberately does not name — see friction log.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run DD-6, DD-7",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-physical-inspection",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "medium",
+    "consequence": "medium",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "low",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [],
+  "access_actuation_kind": "tool_surface_missing",
+  "oversight": "Photo-based defect detection (DD-7) supports the inspector who remains the decision-maker; notes-to-report generation (DD-6) is largely unattended.",
+  "required_tools": [
+    "multimodal vision model",
+    "inspection checklist app",
+    "camera"
+  ],
+  "grounding_doc_ids": [
+    "ka-condition-report"
+  ]
+}

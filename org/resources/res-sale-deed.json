@@ -1,0 +1,12 @@
+{
+  "id": "res-sale-deed",
+  "name": "Registered sale deed",
+  "description": "Execution-ready then registered sale deed transferring legal title to the buyer at the sub-registrar.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.4, 8.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "right"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "team-finance",
+  "name": "Finance team",
+  "description": "Token disbursement, loan coordination, fund settlement and deal reconciliation, seller payout, working-capital and venture-debt management. Owned via the Head of Strategy & Capital role.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 8.6, 9.3, 10",
+    "confidence": "medium",
+    "last_verified": "2026-06-19"
+  },
+  "kind": "team",
+  "composed_of_ids": []
+}

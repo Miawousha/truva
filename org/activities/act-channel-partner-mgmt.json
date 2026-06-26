@@ -1,0 +1,22 @@
+{
+  "id": "act-channel-partner-mgmt",
+  "name": "Manage channel partners and brokers",
+  "description": "Recruit and coordinate the broker/channel-partner network feeding seller mandates and buyer demand; manage comms, incentives, and attribution. Largely manual. Process 11.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 11",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-acquisitions",
+  "input_resource_ids": [
+    "res-channel-network"
+  ],
+  "output_resource_ids": [
+    "res-seller-lead",
+    "res-buyer-lead"
+  ],
+  "goal_ids": [
+    "goal-multi-city"
+  ]
+}

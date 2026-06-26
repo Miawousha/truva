@@ -1,0 +1,22 @@
+{
+  "id": "act-registration-readiness",
+  "name": "Check registration readiness and document gaps",
+  "description": "Verify the deed, NOC, KYC, and fee inputs are complete and consistent before the sub-registrar appointment, and flag any gap that would stall registration. The final accuracy gate. Steps 8.4-8.5.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.4, 8.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-legal",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-sale-deed",
+    "res-society-noc"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-fast-sale",
+    "goal-trust-quality"
+  ]
+}

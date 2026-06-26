@@ -1,0 +1,21 @@
+{
+  "id": "act-capture-buyer-leads",
+  "name": "Capture and centralize buyer leads",
+  "description": "Capture buyer enquiries from all channels into one pipeline with requirements (budget, micro-market, configuration, timeline). WhatsApp threads are not structured data. Step 6.1.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 6.1",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-buyer-experience",
+  "input_resource_ids": [
+    "res-listing"
+  ],
+  "output_resource_ids": [
+    "res-buyer-lead"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

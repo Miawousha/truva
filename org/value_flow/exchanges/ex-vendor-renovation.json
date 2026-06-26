@@ -1,0 +1,16 @@
+{
+  "id": "ex-vendor-renovation",
+  "name": "Vendors perform renovation and staging for payment",
+  "description": "Renovation/staging/media vendors provide their services; Truva pays them out of working capital. Vendor reliability and quality directly affect the spread and downstream assurance claims.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 4.2, 4.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "team-operations",
+  "receiver_stakeholder_id": "sh-vendors",
+  "provided_resource_id": "res-renovated-home",
+  "returned_resource_id": "res-working-capital",
+  "direction": "stakeholder_to_org"
+}

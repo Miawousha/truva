@@ -1,0 +1,16 @@
+{
+  "id": "ex-society-noc",
+  "name": "Society issues transfer NOC against cleared dues",
+  "description": "The cooperative society issues the transfer NOC; Truva clears any outstanding maintenance dues. A gating, slow, idiosyncratic step required for registration.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.3, 8.3",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "provider_agent_id": "team-operations",
+  "receiver_stakeholder_id": "sh-society",
+  "provided_resource_id": "res-society-noc",
+  "returned_resource_id": "res-working-capital",
+  "direction": "stakeholder_to_org"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ka-cost-ledger",
+  "name": "Per-home cost ledger (record)",
+  "description": "Evidence of each home's actual costs (token, renovation, rent, marketing, fees) reconciled at close. A record — output, not a defining document; today scattered across finance/ops/vendor spreadsheets (WC-2 / D6=2).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.6, Process 10; opportunity-run WC-2",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-cost-ledger",
+  "type": "record",
+  "executability": "structured",
+  "governs_ids": [],
+  "satisfies_requirement_ids": [
+    "req-venture-debt-covenants"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act-assemble-cost-ledger",
+  "name": "Assemble per-home cost ledger and reporting",
+  "description": "Assemble each home's cost ledger from finance, ops, and vendor inputs and generate treasury and venture-debt reporting. Process 10.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 10; opportunity-run WC-2",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-finance",
+  "input_resource_ids": [
+    "res-cost-ledger"
+  ],
+  "output_resource_ids": [
+    "res-cost-ledger"
+  ],
+  "goal_ids": [
+    "goal-working-capital"
+  ]
+}

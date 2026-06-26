@@ -1,0 +1,12 @@
+{
+  "id": "res-mandate-contract",
+  "name": "Exclusive mandate agreement",
+  "description": "Signed exclusive seller mandate fixing the guaranteed floor price, six-month timeline, rent-coverage terms, and Truva's exclusivity. The legal instrument that brings a home into the live pipeline.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "right"
+}

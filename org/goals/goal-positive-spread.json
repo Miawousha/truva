@@ -1,0 +1,12 @@
+{
+  "id": "goal-positive-spread",
+  "name": "Keep the price spread positive on every home",
+  "description": "Sell above the guaranteed floor by enough to cover renovation, staging, legal, rent, token cost of capital, marketing, and ops, and still profit. Pricing must be sharp on every single home.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-model-and-struggles.md Where the money comes from",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "measure": "Realized sale price minus guaranteed floor minus fully-loaded per-home cost, per deal"
+}

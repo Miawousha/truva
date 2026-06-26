@@ -1,0 +1,12 @@
+{
+  "id": "sh-houseeazy",
+  "name": "HouseEazy",
+  "description": "Closest direct competitor: Noida-based full-stack resale with an AI/ML pricing algorithm. Better funded (~$25.4M) and a round ahead; expanding into Mumbai/Pune/Bengaluru — a geographic collision course.",
+  "metadata": {},
+  "provenance": {
+    "source": "truva-research.md Competitors",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "competitor"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ka-deal-status",
+  "name": "Per-home deal status (record)",
+  "description": "Evidence of where each live home stands across stages. Aspires to structured (a deal tracker) but today is scattered across WhatsApp threads, spreadsheets, and a partial tracker (OC-1 / D6=2). Existence of a clean tracker is an assumption.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 13; opportunity-run OC-1",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-deal-tracker",
+  "type": "record",
+  "executability": "structured",
+  "governs_ids": [],
+  "satisfies_requirement_ids": []
+}

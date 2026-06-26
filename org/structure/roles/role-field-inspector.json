@@ -1,0 +1,17 @@
+{
+  "id": "role-field-inspector",
+  "name": "Field inspector",
+  "metadata": {
+    "status": "unfilled - functional role"
+  },
+  "provenance": {
+    "source": "process-map.md Process 3.5 (assumption)",
+    "confidence": "low",
+    "last_verified": "2026-06-15"
+  },
+  "filled_by_agent_ids": [],
+  "responsibilities": [
+    "Inspect physical condition, structure, fittings",
+    "Record defects and light/noise attribute scores"
+  ]
+}

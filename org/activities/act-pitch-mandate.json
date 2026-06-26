@@ -1,0 +1,22 @@
+{
+  "id": "act-pitch-mandate",
+  "name": "Pitch the mandate and negotiate terms",
+  "description": "Present the guaranteed floor, six-month guarantee, upfront token, rent coverage, and zero-commission promise, then negotiate the final guaranteed number with the seller. High-touch, bespoke per seller. Step 1.4.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 1.4",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-acquisitions",
+  "input_resource_ids": [
+    "res-valuation",
+    "res-guarantee-package",
+    "res-seller-lead"
+  ],
+  "output_resource_ids": [],
+  "goal_ids": [
+    "goal-trust-quality",
+    "goal-positive-spread"
+  ]
+}

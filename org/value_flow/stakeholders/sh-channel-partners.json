@@ -1,0 +1,12 @@
+{
+  "id": "sh-channel-partners",
+  "name": "Channel partners and brokers",
+  "description": "Broker and channel-partner network feeding both seller mandates and buyer demand; coordination is manual and does not compound on its own.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 11",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "kind": "partner"
+}

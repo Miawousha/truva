@@ -1,0 +1,32 @@
+{
+  "id": "da-schedule-visit",
+  "name": "Schedule & coordinate the visit — readiness",
+  "description": "VO-1 (D5=5, D4=3, D6=3). Fully delegable coordination, but buyer/home/host availability live in informal calendars and messages (D6=3). access_actuation binds; relational_stake presses because errors disrupt a three-party human appointment.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run VO-1",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-schedule-visit",
+  "autonomy": "act_and_report",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "low",
+    "reversibility": "high",
+    "delegable_authority": "high",
+    "access_actuation": "medium",
+    "relational_stake": "medium"
+  },
+  "binding_constraint": "access_actuation",
+  "secondary_constraints": [
+    "relational_stake"
+  ],
+  "access_actuation_kind": "data_scattered",
+  "oversight": "Booking, confirming, reminding, rescheduling can run end to end (VO-1 D5=5); a double-booking visibly disrupts a buyer and host (D4=3).",
+  "required_tools": [
+    "calendar/scheduler",
+    "WhatsApp API"
+  ],
+  "grounding_doc_ids": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cap-market-expansion",
+  "name": "New-market build-out",
+  "description": "Stand up new operating micro-markets (Delhi NCR, Bengaluru), rebuilding local valuation data, society relationships, renovation supply chain, legal quirks, and buyer behavior. Playbooks do not travel.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md Process 14; truva-model-and-struggles.md #6",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "held_by_agent_ids": [
+    "team-hr"
+  ],
+  "activity_ids": [
+    "act-people-expansion"
+  ],
+  "role_ids": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "act-execute-registration",
+  "name": "Execute registration at the sub-registrar",
+  "description": "Book the sub-registrar appointment and coordinate buyer/seller attendance, payment of stamp duty and fees, and execution and registration of the sale deed. Step 8.5.",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 8.5",
+    "confidence": "high",
+    "last_verified": "2026-06-15"
+  },
+  "responsible_agent_id": "team-operations",
+  "parent_activity_id": "act-transaction-close",
+  "input_resource_ids": [
+    "res-sale-deed"
+  ],
+  "output_resource_ids": [
+    "res-sale-deed"
+  ],
+  "goal_ids": [
+    "goal-fast-sale"
+  ]
+}

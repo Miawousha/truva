@@ -1,0 +1,19 @@
+{
+  "id": "ka-condition-report",
+  "name": "Inspection / condition-report template",
+  "description": "Checklist-driven condition report capturing defects and light/noise attribute scores. Structured in format, but field inputs (notes, photos) are messy and scattered (DD-6 / D6=3).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 3.5; opportunity-run DD-6",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "resource_id": "res-condition-report",
+  "type": "procedure",
+  "executability": "structured",
+  "governs_ids": [
+    "act-physical-inspection",
+    "act-scope-renovation"
+  ],
+  "satisfies_requirement_ids": []
+}

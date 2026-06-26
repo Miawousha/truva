@@ -1,0 +1,34 @@
+{
+  "id": "da-prepare-deed",
+  "name": "Prepare sale deed & stamp duty — readiness",
+  "description": "TC-4 (D1=5, D4=1, D5=2). The drafting is clean structured-text work grounded by a structured procedure (capability is fine), but a sale deed needs certification-grade accuracy and a non-human cannot execute a legal instrument that registration rejection or financial loss hinges on. delegable_authority binds; capability does not.",
+  "metadata": {},
+  "provenance": {
+    "source": "opportunity-run TC-4",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "activity_id": "act-prepare-deed",
+  "autonomy": "recommend",
+  "envelope": {
+    "verifiability": "high",
+    "consequence": "high",
+    "reversibility": "low",
+    "delegable_authority": "low",
+    "access_actuation": "medium",
+    "relational_stake": "low"
+  },
+  "binding_constraint": "delegable_authority",
+  "secondary_constraints": [
+    "reversibility",
+    "consequence"
+  ],
+  "oversight": "Drafts the deed and computes fees (TC-4 D4=1, D5=2); legal and party sign-off required before anything binds.",
+  "required_tools": [
+    "deed drafting",
+    "stamp-duty calculator"
+  ],
+  "grounding_doc_ids": [
+    "ka-deed-stampduty"
+  ]
+}

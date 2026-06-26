@@ -1,0 +1,15 @@
+{
+  "id": "cl-assurance-feedback",
+  "name": "Assurance-claim pattern feedback to renovation quality",
+  "description": "Analyzes the body of one-year-assurance claims to surface recurring defect patterns and feed them back to renovation scoping and quality control. PS-3. Structured claim log likely not yet in place (D6=2).",
+  "metadata": {},
+  "provenance": {
+    "source": "process-map.md 9.2; opportunity-run PS-3",
+    "confidence": "medium",
+    "last_verified": "2026-06-15"
+  },
+  "monitored_id": "res-assurance-log",
+  "metric": "recurring defect patterns in buyer-assurance claims",
+  "corrective_activity_id": "act-scope-renovation",
+  "frequency": "periodic"
+}
