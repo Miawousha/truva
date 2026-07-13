@@ -8,5 +8,8 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
-  "measure": "Guaranteed/modeled price versus final sale price, trended per micro-market"
+  "kind": "operational",
+  "measure": "Guaranteed/modeled price versus final sale price, trended per micro-market",
+  "owner_agent_id": "team-pricing",
+  "serves_stakeholder_ids": []
 }

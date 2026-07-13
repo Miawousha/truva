@@ -11,6 +11,7 @@
   "monitored_id": "res-home-inventory",
   "metric": "days on market versus the six-month guarantee window",
   "corrective_activity_id": "act-reprice-slow",
+  "operator_agent_id": "team-pricing",
   "target": {
     "value": 45,
     "unit": "days"

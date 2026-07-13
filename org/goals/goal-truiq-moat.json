@@ -8,5 +8,8 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
-  "measure": "Dataset coverage/quality and speed-to-sale uplift versus market"
+  "kind": "strategic",
+  "measure": "Dataset coverage/quality and speed-to-sale uplift versus market",
+  "owner_agent_id": "team-engineering",
+  "serves_stakeholder_ids": []
 }

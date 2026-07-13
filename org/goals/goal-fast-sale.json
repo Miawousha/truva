@@ -8,10 +8,12 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
+  "kind": "operational",
   "target": {
     "metric": "average time to sell",
     "value": 45,
     "unit": "days",
     "direction": "at_most"
-  }
+  },
+  "serves_stakeholder_ids": []
 }

@@ -8,5 +8,7 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
-  "measure": "Number of profitable operating micro-markets / cities"
+  "kind": "strategic",
+  "measure": "Number of profitable operating micro-markets / cities",
+  "serves_stakeholder_ids": []
 }

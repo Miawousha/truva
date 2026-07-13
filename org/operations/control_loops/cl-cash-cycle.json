@@ -11,5 +11,6 @@
   "monitored_id": "res-working-capital",
   "metric": "cash tied up per live home and cash-conversion-cycle length versus financing capacity",
   "corrective_activity_id": "act-treasury",
+  "operator_agent_id": "team-finance",
   "frequency": "continuous"
 }

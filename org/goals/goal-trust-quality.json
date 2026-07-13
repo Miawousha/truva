@@ -8,5 +8,7 @@
     "confidence": "high",
     "last_verified": "2026-06-19"
   },
-  "measure": "Assurance-claim rate and seller/buyer satisfaction; deals won versus a broker"
+  "kind": "mission",
+  "measure": "Assurance-claim rate and seller/buyer satisfaction; deals won versus a broker",
+  "serves_stakeholder_ids": []
 }

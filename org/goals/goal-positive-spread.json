@@ -8,5 +8,7 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
-  "measure": "Realized sale price minus guaranteed floor minus fully-loaded per-home cost, per deal"
+  "kind": "operational",
+  "measure": "Realized sale price minus guaranteed floor minus fully-loaded per-home cost, per deal",
+  "serves_stakeholder_ids": []
 }

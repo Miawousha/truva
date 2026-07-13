@@ -8,10 +8,12 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
+  "kind": "strategic",
   "target": {
     "metric": "GMV facilitated (12 months)",
     "value": 1000,
     "unit": "Rs crore",
     "direction": "at_least"
-  }
+  },
+  "serves_stakeholder_ids": []
 }

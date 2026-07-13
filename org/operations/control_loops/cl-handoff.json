@@ -11,5 +11,6 @@
   "monitored_id": "act-ops-coordination",
   "metric": "stalled handoffs between functions versus the six-month guarantee schedule",
   "corrective_activity_id": "act-ops-coordination",
+  "operator_agent_id": "team-operations",
   "frequency": "continuous"
 }

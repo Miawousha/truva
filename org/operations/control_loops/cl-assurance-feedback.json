@@ -11,5 +11,6 @@
   "monitored_id": "res-assurance-log",
   "metric": "recurring defect patterns in buyer-assurance claims",
   "corrective_activity_id": "act-scope-renovation",
+  "operator_agent_id": "team-operations",
   "frequency": "periodic"
 }

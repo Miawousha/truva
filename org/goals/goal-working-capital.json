@@ -8,5 +8,8 @@
     "confidence": "high",
     "last_verified": "2026-06-15"
   },
-  "measure": "Cash tied up per live home and cash-conversion-cycle length versus financing capacity"
+  "kind": "strategic",
+  "measure": "Cash tied up per live home and cash-conversion-cycle length versus financing capacity",
+  "owner_agent_id": "team-finance",
+  "serves_stakeholder_ids": []
 }

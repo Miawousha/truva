@@ -11,5 +11,6 @@
   "monitored_id": "goal-pricing-accuracy",
   "metric": "modeled/guaranteed price versus final sale price, per micro-market",
   "corrective_activity_id": "act-reconcile-deal",
+  "operator_agent_id": "team-finance",
   "frequency": "per deal at close"
 }
