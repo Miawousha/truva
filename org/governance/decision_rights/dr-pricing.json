@@ -1,0 +1,18 @@
+{
+  "id": "dr-pricing",
+  "name": "Pricing & repricing approvals",
+  "description": "Sign-off on repricing slow-moving inventory. Approver inferred as the Pricing / Valuation analyst, the role that sets the guaranteed floor and sale price; escalates to the COO because a reprice moves the per-home spread.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-pricing-analyst"
+  ],
+  "over_ids": [
+    "act-reprice-slow"
+  ],
+  "escalation_to_id": "role-coo"
+}

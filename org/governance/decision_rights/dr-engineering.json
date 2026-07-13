@@ -1,0 +1,18 @@
+{
+  "id": "dr-engineering",
+  "name": "TruIQ & product engineering approvals",
+  "description": "Sign-off on building and maintaining TruIQ and the product stack. Approver inferred as the CTO, the role that owns TruIQ strategy and sets engineering direction.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-cto"
+  ],
+  "over_ids": [
+    "act-build-truiq"
+  ],
+  "escalation_to_id": null
+}

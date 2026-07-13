@@ -1,0 +1,19 @@
+{
+  "id": "dr-acquisitions",
+  "name": "Seller-mandate & channel approvals",
+  "description": "Sign-off on binding seller mandates (with token) and on channel-partner engagement. Approver inferred as the Acquisitions Head, the role accountable for seller-mandate origination.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-acquisitions-head"
+  ],
+  "over_ids": [
+    "act-sign-mandate",
+    "act-channel-partner-mgmt"
+  ],
+  "escalation_to_id": "role-coo"
+}

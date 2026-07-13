@@ -1,0 +1,19 @@
+{
+  "id": "dr-buyer-experience",
+  "name": "Buyer-journey approvals",
+  "description": "Sign-off on buyer-lead capture and on signing the MoU / collecting the buyer token. Approver inferred as the Buyer Experience Lead, the role that owns the buyer journey from lead capture to MoU.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-buyer-experience-lead"
+  ],
+  "over_ids": [
+    "act-capture-buyer-leads",
+    "act-sign-mou"
+  ],
+  "escalation_to_id": "role-coo"
+}

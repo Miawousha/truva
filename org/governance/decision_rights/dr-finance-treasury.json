@@ -1,0 +1,22 @@
+{
+  "id": "dr-finance-treasury",
+  "name": "Finance, treasury & payout approvals",
+  "description": "Sign-off on the per-home cost ledger, buyer home-loan coordination, seller close-out/final payout, seller payout, and working-capital/treasury. Approver inferred as the Head of Strategy & Capital, the role accountable for working capital and treasury.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-head-strategy-capital"
+  ],
+  "over_ids": [
+    "act-assemble-cost-ledger",
+    "act-buyer-loan-coord",
+    "act-close-seller-relationship",
+    "act-seller-payout",
+    "act-treasury"
+  ],
+  "escalation_to_id": null
+}

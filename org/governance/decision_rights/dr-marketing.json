@@ -1,0 +1,19 @@
+{
+  "id": "dr-marketing",
+  "name": "Marketing & demand-generation approvals",
+  "description": "Sign-off on building the listing and generating buyer demand. NO marketing-head role is modeled in Truva's structure; the COO is assumed as the operational owner as a placeholder — this is the weakest inference in the set and most needs founder confirmation (it may be a founder/CEO or an unmodeled marketing lead).",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred during the 2026-07-13 ontology-0.2.0 retrofit; NO accountable marketing role exists in the model, COO assumed as placeholder — confirm the real approver with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-coo"
+  ],
+  "over_ids": [
+    "act-build-listing",
+    "act-generate-demand"
+  ],
+  "escalation_to_id": null
+}

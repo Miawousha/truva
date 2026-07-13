@@ -1,0 +1,20 @@
+{
+  "id": "dr-legal",
+  "name": "Legal & title clearance approvals",
+  "description": "Sign-off on society-dues checks, registration readiness, and outstanding-seller-loan verification. Approver inferred as the Title / legal verifier, the role accountable for tracing title and clearing encumbrances.",
+  "metadata": {},
+  "provenance": {
+    "source": "Inferred from the structure facet's accountable roles during the 2026-07-13 ontology-0.2.0 retrofit; approver identity NOT sourced from Truva artifacts — confirm with founders.",
+    "confidence": "low",
+    "last_verified": "2026-07-13"
+  },
+  "decided_by_ids": [
+    "role-title-verifier"
+  ],
+  "over_ids": [
+    "act-check-society-dues",
+    "act-registration-readiness",
+    "act-verify-seller-loan"
+  ],
+  "escalation_to_id": "role-coo"
+}
